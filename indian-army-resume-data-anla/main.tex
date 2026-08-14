@@ -1,0 +1,115 @@
+\documentclass[a4paper,10pt]{article}
+%-----------------------------------------------------------
+\usepackage[top=0.45in, bottom=0.45in, left=0.55in, right=0.85in]{geometry}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{palatino}
+\usepackage{tabularx}
+\fontfamily{SansSerif}
+\selectfont
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+\usepackage{color}
+\definecolor{mygrey}{gray}{0.75}
+\textheight=9.75in
+\raggedbottom
+
+\setlength{\tabcolsep}{0in}
+\newcommand{\isep}{-2 pt}
+\newcommand{\lsep}{-0.5cm}
+\newcommand{\psep}{-0.6cm}
+\renewcommand{\labelitemii}{$\circ$}
+
+\pagestyle{empty}
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\small \colorbox{mygrey}{\begin{minipage}{0.975\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+	\textsc{{\textbf{#1}}} & \textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+%-----------------------------------------------------------
+
+\begin{document}
+\hspace{0.2cm}\\[-0.2cm]
+
+\textbf{Harshit Joshi} \\
+\indent Dehradun, Uttarakhand \\
+\indent Email-id : \textbf{advoin0@gmail.com} \\
+\indent Mobile No.: \textbf{+91 9119755165} \\
+\indent LinkedIn : \textbf{linkedin.com/in/harshit-joshi} \\
+\indent GitHub : \textbf{github.com/harsh1t-josh1} \\
+
+\resheading{\textbf{ACADEMIC DETAILS} }\\[\lsep]
+\\ \\
+\indent \begin{tabular}{ l @{\hskip 0.15in} l @{\hskip 0.15in} l @{\hskip 0.15in} l @{\hskip 0.15in} l }
+\hline
+\textbf{Examination} & \textbf{University} & \textbf{Institute} & \textbf{Year} & \textbf{CGPA} \\
+\hline
+UnderGraduate Specialization: & \textit{Computer Science Engineering} \\
+B.Tech & Doon University & Doon University & 2024--2028 & 8.56 \\
+\hline
+\end{tabular}
+\\ \\[-0.2cm]
+
+\resheading{\textbf{TECHNICAL SKILLS} }\\[\lsep]
+\begin{itemize}\itemsep \isep
+\item \noindent \textbf{Databases \& Languages}: PostgreSQL, SQL, Python, Redis, Java, C, C++.
+\item \noindent \textbf{Data Analysis \& Methodologies}: Exploratory Data Analysis (EDA), Statistical Analysis, Data Cleaning, Feature Engineering, Trend Analysis, Reporting, Data Processing, Data Quality, Data Management.
+\item \noindent \textbf{Libraries \& Frameworks}: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow, Keras, PyTorch.
+\item \noindent \textbf{Tools \& IDEs}: Git, GitHub, Jupyter, Google Colab, VS Code, Streamlit.
+\end{itemize}
+
+\resheading{\textbf{EXPERIENCE} }\\[\lsep]
+\begin{itemize}
+\item \textbf{Academic ERP Data Management System} \\
+ \emph{(Maya University, Goodwill Paradise, and Acacia Public School)} \\[-0.6cm]
+	\begin{itemize}\itemsep \isep
+	\item Designed and developed structured database architectures and ERP systems for multiple educational institutions.
+	\item Managed academic and administrative record-keeping using SQL and PostgreSQL, streamlining reporting workflows and data organization.
+	\end{itemize}
+
+\item \textbf{Computer Vision Trainee} \\
+ \emph{(Defence Research \& Development Organisation (DRDO), IRDE, Oct. 2025 - Jan. 2026)} \\[-0.6cm]
+	\begin{itemize}\itemsep \isep
+	\item Developed a defence targeting application by detecting humans in video streams using YOLO.
+	\item Applied MediaPipe Pose mapping to accurately estimate the intended target region 4-5 cm below the head.
+	\end{itemize}
+
+\item \textbf{Computer Vision Intern} \\
+ \emph{(Defence Research \& Development Organisation (DRDO), IRDE, Aug. 2025)} \\[-0.6cm]
+	\begin{itemize}\itemsep \isep
+	\item Executed image processing workflows via OpenCV and Python (filtering, dynamic background subtraction).
+	\item Evaluated R-CNN and YOLO deep learning models targeting real-time object classification and analysis.
+	\end{itemize}
+\end{itemize}
+
+\resheading{\textbf{PROJECTS} }\\[\lsep]
+\begin{itemize}
+\item \textbf{E-Commerce Customer Analysis \& EDA} \\[-0.6cm]
+	\begin{itemize}\itemsep \isep
+	\item Cleaned and processed 5M+ structured transactional records using Python (Pandas/NumPy), treating large-scale dataset anomalies.
+	\item Executed comprehensive Exploratory Data Analysis (EDA) and statistical distributions to uncover high-impact purchasing patterns.
+	\end{itemize}
+
+\item \textbf{Aadhaar Data Science Solution (Hackathon Project)} \\[-0.6cm]
+	\begin{itemize}\itemsep \isep
+	\item Executed critical data-science workflows, deep data cleaning, and EDA on massive encrypted demographic datasets using SQL and Python.
+	\end{itemize}
+
+\item \textbf{Medical Object Detection \& Classification} \\[-0.6cm]
+	\begin{itemize}\itemsep \isep
+	\item Developed YOLOv8 and R-CNN models to detect brain tumors and classify oral cancer utilizing clinical and histopathological images.
+	\end{itemize}
+\end{itemize}
+
+\resheading{\textbf{ACHIEVEMENTS} }\\[\lsep]
+\begin{itemize}\itemsep \isep
+\item \noindent \textbf{Winner} - Government of India Aadhaar Data Science Hackathon.
+\item \noindent \textbf{Winner} - University-level Hackathon, Doon University.
+\end{itemize}
+
+\end{document}

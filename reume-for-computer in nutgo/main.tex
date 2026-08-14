@@ -1,0 +1,196 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins to ensure everything is strictly one page
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting - Headlines bigger (Large instead of large)
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\Large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Harshit Joshi} \\ \vspace{2pt}
+    \small Computer Vision Engineer $|$ AI \& Real-Time Perception Systems \\ \vspace{2pt}
+    \small +91 9119755165 $|$ \href{mailto:24ce44@doonuniversity.ac.in}{\underline{24ce44@doonuniversity.ac.in}} $|$ 
+    \href{https://www.linkedin.com/in/harshit-joshi-6a50003a0/}{\underline{linkedin.com/in/harshit-joshi}} $|$
+    \href{https://github.com/24ce44-star}{\underline{github.com/24ce44-star}}
+\end{center}
+
+\vspace{-10pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Doon University}{Dehradun, Uttarakhand}
+      {Bachelor of Technology (B.Tech) in Computer Science Engineering; CGPA: 8.56/10}{2024 -- 2028}
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python} \\
+     \textbf{Machine Learning}{: Supervised Learning, Unsupervised Learning} \\
+     \textbf{Computer Vision}{: OpenCV, Camera Calibration, Stereo Vision, Geometric Transformations, Pose Estimation, Object Detection, Image Classification, OCR} \\
+     \textbf{Deep Learning Models}{: CNN, YOLOv8, MediaPipe Pose, ResNet50, Vision Language Models (VLM), Autoencoders (Denoising)} \\
+     \textbf{Libraries \& Frameworks}{: NumPy, SciPy, PyTorch} \\
+     \textbf{Tools \& Hardware}{: Git, GitHub, Arduino, Raspberry Pi, Jetson Nano, Google Colab, VS Code}
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Defence Research \& Development Organisation (DRDO), IRDE}{Dehradun, Uttarakhand}
+      {Computer Vision Trainee}{Oct. 2025 -- Jan. 2026}
+      \resumeItemListStart
+        \resumeItem{Engineered robust real-time human detection and pose estimation pipelines tailored for end-to-end perception systems using YOLOv8 and MediaPipe.}
+        \resumeItem{Built continuous OpenCV video processing logic targeting rapid object tracking, keypoint tracking, and motion analysis.}
+        \resumeItem{Integrated Python computer vision outputs into hardware systems (Arduino) to emulate real-world production-grade constraints under target latency.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Defence Research \& Development Organisation (DRDO), IRDE}{Dehradun, Uttarakhand}
+      {Computer Vision Intern}{Aug. 2025}
+      \resumeItemListStart
+        \resumeItem{Executed fast image processing workflows incorporating filtering, edge extraction, and dynamic background subtraction pipelines via OpenCV.}
+        \resumeItem{Tested deep learning algorithms emphasizing robust real-time object classification within mobile machine learning environments.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+        {\textbf{Human Pose Estimation (DRDO)} $|$ \emph{Python, OpenCV, YOLOv8, MediaPipe}}{}
+        \resumeItemListStart
+          \resumeItem{Built a real-time human pose estimation system successfully mapping anatomical landmarks across continuous video streams.}
+          \resumeItem{Developed pose-tracking logic to maintain high-accuracy spatial coordinates leveraging continuous OpenCV integrations.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{Emotion-Aware Real-time Embedded Agent} $|$ \emph{Python, OpenCV, Raspberry Pi, Arduino}}{}
+        \resumeItemListStart
+          \resumeItem{Implemented facial tracking and bounding box object detection to evaluate user sentiment directly on edge hardware.}
+          \resumeItem{Synced the multi-threaded computer vision processing pipeline reliably with microcontrollers for responsive interaction.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{Medical Object Detection with YOLOv8} $|$ \emph{Python, YOLOv8, PyTorch, OpenCV, Streamlit}}{}
+        \resumeItemListStart
+          \resumeItem{Trained deep learning object detection models targeting robust identification of tumors, optimized for real-time inference.}
+          \resumeItem{Applied essential visual pre-processing transformations utilizing OpenCV prior to displaying endpoints via a UI.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{Pathological Deep Learning Image Classification} $|$ \emph{Python, PyTorch, ResNet50, OpenCV}}{}
+        \resumeItemListStart
+          \resumeItem{Engineered scalable architectures parsing medical datasets through rapid feature extraction utilizing ResNet50 layers.}
+          \resumeItem{Curated and augmented extensive visual data to significantly elevate overall PyTorch classification accuracy.}
+        \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------RESEARCH-----------
+\section{Research}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Research Report: Free Space Optical Communication (FSOC)}}{}
+      \vspace{-5pt}
+      \resumeItemListStart
+         \resumeItem{Evaluated architectural constraints and atmospheric interference patterns for alternative high-bandwidth communication mediums.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\end{document}
