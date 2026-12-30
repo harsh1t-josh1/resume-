@@ -1,70 +1,274 @@
+AI — AI Intern
 
-=================================================================
-Data Analytics
-=================================================================
-Use my current verified resume as the source and tailor ONE one-page ATS-friendly resume for this role: Data Analytics Intern.
-Target role: Data Analytics Intern.
-Keep the existing clean Harvard-style single-column design, prominent name, Education with CGPA 8.56/10 near the top, no summary, consistently readable fonts, and dark turquoise highlighted PROFESSIONAL EXPERIENCE and SELECTED PROJECTS headings.
-Keep my two DRDO IRDE appointments titled Computer Vision Intern: October 2024–January 2025 (Python/OpenCV image filtering, quantization, false-color X-ray visualization, HDR enhancement and image denoising), and August 2025 (general computer-vision research in a controlled setting). Do not change verified dates; keep the safe high-level wording without disclosing sensitive targeting details. Prioritize Python Tutor for Python/AI roles, Academic ERP PostgreSQL/SQL for analytics and database roles, and DRDO for computer vision. Reorder existing entries and the actual selected projects according to the requirements. Include the two Doon University first prizes and Aadhaar hackathon as Participant only.
-Use only my verified qualifications (Python, SQL, Java, C, C++, Pandas, NumPy, MySQL, PostgreSQL, MongoDB, Linux, Git and other actual skills). Highlight relevant completed work; do not claim a new project, framework, metric, certification, employer or task that I have not confirmed. If a requirement is not established, list it separately as a skill gap instead of inventing it.
-Keep the resume title reusable; do not add the target company name to resume content. Export a text-selectable, exactly one-page PDF; keep the role-specific file with this prompt in the existing role folder. Do not create a duplicate nested Resumes folder.
+Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
+Review before use — Check the exact job description and list gaps separately.
 
-=================================================================
-Data Science
-=================================================================
-Use my current verified resume as the source and tailor ONE one-page ATS-friendly resume for this role: Data Science Intern.
-Target role: Data Science Intern.
-Keep the existing clean Harvard-style single-column design, prominent name, Education with CGPA 8.56/10 near the top, no summary, consistently readable fonts, and dark turquoise highlighted PROFESSIONAL EXPERIENCE and SELECTED PROJECTS headings.
-Keep my two DRDO IRDE appointments titled Computer Vision Intern: October 2024–January 2025 (Python/OpenCV image filtering, quantization, false-color X-ray visualization, HDR enhancement and image denoising), and August 2025 (general computer-vision research in a controlled setting). Do not change verified dates; keep the safe high-level wording without disclosing sensitive targeting details. Prioritize Python Tutor for Python/AI roles, Academic ERP PostgreSQL/SQL for analytics and database roles, and DRDO for computer vision. Reorder existing entries and the actual selected projects according to the requirements. Include the two Doon University first prizes and Aadhaar hackathon as Participant only.
-Use only my verified qualifications (Python, SQL, Java, C, C++, Pandas, NumPy, MySQL, PostgreSQL, MongoDB, Linux, Git and other actual skills). Highlight relevant completed work; do not claim a new project, framework, metric, certification, employer or task that I have not confirmed. If a requirement is not established, list it separately as a skill gap instead of inventing it.
-Keep the resume title reusable; do not add the target company name to resume content. Export a text-selectable, exactly one-page PDF; keep the role-specific file with this prompt in the existing role folder. Do not create a duplicate nested Resumes folder.
+Harshit Joshi
+AI Intern
+Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
+github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
+EDUCATION
+Doon University, Dehradun | 2024–2028
+B.Tech in Computer Science and Engineering | CGPA 8.56/10
+TECHNICAL SKILLS
+Python, FastAPI, LLM APIs, retrieval-augmented generation (RAG), vector search
+Tool-using agents, external search, summarization, local LLM experiments
+SQL, PostgreSQL, MySQL, MongoDB, Git, GitHub, Linux
+PROFESSIONAL EXPERIENCE
+Python Tutor | Code analysis and debugging
+Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
+DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
+Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Worked on HDR image enhancement and transformer-based image denoising.
+SELECTED PROJECTS
+AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS product
+Built a RAG chatbot for legal questions. Connected a FastAPI backend to a vector database and an LLM API to retrieve documents and generate answers.
+Implemented multi-step agents that use external search when vector retrieval finds no relevant documents and ask the LLM to summarize the results.
+Experimented with LoRA, QLoRA and quantization using local language models.
+Custom optical character recognition (OCR)
+Built a custom OCR project to extract text from images.
+Security alert classification
+Used pretrained BERT and RoBERTa for inference and text feature extraction to classify security alerts.
+Road accident detection in CCTV footage
+Identified a class imbalance that biased YOLOv8 toward car-to-car collisions. Re-annotated and augmented rarer accident classes, retrained the detector and evaluated results by accident type.
+HACKATHONS & AWARDS
+Two first prizes   |   Doon University hackathons
+Participant   |   Aadhaar Data Science Hackathon
 
-=================================================================
-Machine Learning
-=================================================================
-Use my current verified resume as the source and tailor ONE one-page ATS-friendly resume for this role: Machine Learning Intern.
-Target role: Machine Learning Intern.
-Keep the existing clean Harvard-style single-column design, prominent name, Education with CGPA 8.56/10 near the top, no summary, consistently readable fonts, and dark turquoise highlighted PROFESSIONAL EXPERIENCE and SELECTED PROJECTS headings.
-Keep my two DRDO IRDE appointments titled Computer Vision Intern: October 2024–January 2025 (Python/OpenCV image filtering, quantization, false-color X-ray visualization, HDR enhancement and image denoising), and August 2025 (general computer-vision research in a controlled setting). Do not change verified dates; keep the safe high-level wording without disclosing sensitive targeting details. Prioritize Python Tutor for Python/AI roles, Academic ERP PostgreSQL/SQL for analytics and database roles, and DRDO for computer vision. Reorder existing entries and the actual selected projects according to the requirements. Include the two Doon University first prizes and Aadhaar hackathon as Participant only.
-Use only my verified qualifications (Python, SQL, Java, C, C++, Pandas, NumPy, MySQL, PostgreSQL, MongoDB, Linux, Git and other actual skills). Highlight relevant completed work; do not claim a new project, framework, metric, certification, employer or task that I have not confirmed. If a requirement is not established, list it separately as a skill gap instead of inventing it.
-Keep the resume title reusable; do not add the target company name to resume content. Export a text-selectable, exactly one-page PDF; keep the role-specific file with this prompt in the existing role folder. Do not create a duplicate nested Resumes folder.
+============================================================
 
-=================================================================
-AI
-=================================================================
-Use my current verified resume as the source and tailor ONE one-page ATS-friendly resume for this role: AI Intern.
-Target role: AI Intern.
-Keep the existing clean Harvard-style single-column design, prominent name, Education with CGPA 8.56/10 near the top, no summary, consistently readable fonts, and dark turquoise highlighted PROFESSIONAL EXPERIENCE and SELECTED PROJECTS headings.
-Keep my two DRDO IRDE appointments titled Computer Vision Intern: October 2024–January 2025 (Python/OpenCV image filtering, quantization, false-color X-ray visualization, HDR enhancement and image denoising), and August 2025 (general computer-vision research in a controlled setting). Do not change verified dates; keep the safe high-level wording without disclosing sensitive targeting details. Prioritize Python Tutor for Python/AI roles, Academic ERP PostgreSQL/SQL for analytics and database roles, and DRDO for computer vision. Reorder existing entries and the actual selected projects according to the requirements. Include the two Doon University first prizes and Aadhaar hackathon as Participant only.
-Use only my verified qualifications (Python, SQL, Java, C, C++, Pandas, NumPy, MySQL, PostgreSQL, MongoDB, Linux, Git and other actual skills). Highlight relevant completed work; do not claim a new project, framework, metric, certification, employer or task that I have not confirmed. If a requirement is not established, list it separately as a skill gap instead of inventing it.
-Keep the resume title reusable; do not add the target company name to resume content. Export a text-selectable, exactly one-page PDF; keep the role-specific file with this prompt in the existing role folder. Do not create a duplicate nested Resumes folder.
+Computer Vision — Computer Vision Intern
 
-=================================================================
-Computer Vision
-=================================================================
-Use my current verified resume as the source and tailor ONE one-page ATS-friendly resume for this role: Computer Vision Intern.
-Target role: Computer Vision Intern.
-Keep the existing clean Harvard-style single-column design, prominent name, Education with CGPA 8.56/10 near the top, no summary, consistently readable fonts, and dark turquoise highlighted PROFESSIONAL EXPERIENCE and SELECTED PROJECTS headings.
-Keep my two DRDO IRDE appointments titled Computer Vision Intern: October 2024–January 2025 (Python/OpenCV image filtering, quantization, false-color X-ray visualization, HDR enhancement and image denoising), and August 2025 (general computer-vision research in a controlled setting). Do not change verified dates; keep the safe high-level wording without disclosing sensitive targeting details. Prioritize Python Tutor for Python/AI roles, Academic ERP PostgreSQL/SQL for analytics and database roles, and DRDO for computer vision. Reorder existing entries and the actual selected projects according to the requirements. Include the two Doon University first prizes and Aadhaar hackathon as Participant only.
-Use only my verified qualifications (Python, SQL, Java, C, C++, Pandas, NumPy, MySQL, PostgreSQL, MongoDB, Linux, Git and other actual skills). Highlight relevant completed work; do not claim a new project, framework, metric, certification, employer or task that I have not confirmed. If a requirement is not established, list it separately as a skill gap instead of inventing it.
-Keep the resume title reusable; do not add the target company name to resume content. Export a text-selectable, exactly one-page PDF; keep the role-specific file with this prompt in the existing role folder. Do not create a duplicate nested Resumes folder.
+Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
+Review before use — Check the exact job description and list gaps separately.
 
-=================================================================
-Python Internship
-=================================================================
-Use my current verified resume as the source and tailor ONE one-page ATS-friendly resume for this role: Python Intern.
-Target role: Python Intern.
-Keep the existing clean Harvard-style single-column design, prominent name, Education with CGPA 8.56/10 near the top, no summary, consistently readable fonts, and dark turquoise highlighted PROFESSIONAL EXPERIENCE and SELECTED PROJECTS headings.
-Keep my two DRDO IRDE appointments titled Computer Vision Intern: October 2024–January 2025 (Python/OpenCV image filtering, quantization, false-color X-ray visualization, HDR enhancement and image denoising), and August 2025 (general computer-vision research in a controlled setting). Do not change verified dates; keep the safe high-level wording without disclosing sensitive targeting details. Prioritize Python Tutor for Python/AI roles, Academic ERP PostgreSQL/SQL for analytics and database roles, and DRDO for computer vision. Reorder existing entries and the actual selected projects according to the requirements. Include the two Doon University first prizes and Aadhaar hackathon as Participant only.
-Use only my verified qualifications (Python, SQL, Java, C, C++, Pandas, NumPy, MySQL, PostgreSQL, MongoDB, Linux, Git and other actual skills). Highlight relevant completed work; do not claim a new project, framework, metric, certification, employer or task that I have not confirmed. If a requirement is not established, list it separately as a skill gap instead of inventing it.
-Keep the resume title reusable; do not add the target company name to resume content. Export a text-selectable, exactly one-page PDF; keep the role-specific file with this prompt in the existing role folder. Do not create a duplicate nested Resumes folder.
+Harshit Joshi
+Computer Vision Intern
+Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
+github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
+EDUCATION
+Doon University, Dehradun | 2024–2028
+B.Tech in Computer Science and Engineering | CGPA 8.56/10
+TECHNICAL SKILLS
+Python, OpenCV, image processing, feature extraction, Git, C++
+YOLOv8, MediaPipe, Haar cascades, ResNet50, PyTorch, Streamlit
+Image annotation, augmentation, object detection, classification, model evaluation
+PROFESSIONAL EXPERIENCE
+DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
+Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Worked on HDR image enhancement and transformer-based image denoising.
+SELECTED PROJECTS
+Road accident detection in CCTV footage
+Identified a class imbalance that biased YOLOv8 toward car-to-car collisions. Re-annotated and augmented rarer accident classes, retrained the detector and evaluated results by accident type.
+Medical image analysis
+Trained YOLOv8 to locate tumours in brain MRI scans and built a Streamlit viewer for predictions. Adapted ResNet50 to classify oral cancer images using transfer learning.
+Custom optical character recognition (OCR)
+Built a custom OCR project to extract text from images.
+Real-time face recognition
+Built a computer vision application that recognizes faces in a live video stream.
+HACKATHONS & AWARDS
+Two first prizes   |   Doon University hackathons
+Participant   |   Aadhaar Data Science Hackathon
 
-=================================================================
-Python Developer
-=================================================================
-Use my current verified resume as the source and tailor ONE one-page ATS-friendly resume for this role: Python Developer Intern.
-Target role: Python Developer Intern.
-Keep the existing clean Harvard-style single-column design, prominent name, Education with CGPA 8.56/10 near the top, no summary, consistently readable fonts, and dark turquoise highlighted PROFESSIONAL EXPERIENCE and SELECTED PROJECTS headings.
-Keep my two DRDO IRDE appointments titled Computer Vision Intern: October 2024–January 2025 (Python/OpenCV image filtering, quantization, false-color X-ray visualization, HDR enhancement and image denoising), and August 2025 (general computer-vision research in a controlled setting). Do not change verified dates; keep the safe high-level wording without disclosing sensitive targeting details. Prioritize Python Tutor for Python/AI roles, Academic ERP PostgreSQL/SQL for analytics and database roles, and DRDO for computer vision. Reorder existing entries and the actual selected projects according to the requirements. Include the two Doon University first prizes and Aadhaar hackathon as Participant only.
-Use only my verified qualifications (Python, SQL, Java, C, C++, Pandas, NumPy, MySQL, PostgreSQL, MongoDB, Linux, Git and other actual skills). Highlight relevant completed work; do not claim a new project, framework, metric, certification, employer or task that I have not confirmed. If a requirement is not established, list it separately as a skill gap instead of inventing it.
-Keep the resume title reusable; do not add the target company name to resume content. Export a text-selectable, exactly one-page PDF; keep the role-specific file with this prompt in the existing role folder. Do not create a duplicate nested Resumes folder.
+============================================================
+
+Data Analytics — Data Analytics Intern
+
+Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
+Review before use — Check the exact job description and list gaps separately.
+
+Harshit Joshi
+Data Analytics Intern
+Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
+github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
+EDUCATION
+Doon University, Dehradun | 2024–2028
+B.Tech in Computer Science and Engineering | CGPA 8.56/10
+TECHNICAL SKILLS
+SQL, MySQL, PostgreSQL, Power BI, attendance reporting
+Python, Pandas, NumPy, CSV cleaning, exploratory data analysis (EDA)
+Mean, median, mode, Matplotlib, Seaborn, Jupyter, Git
+PROFESSIONAL EXPERIENCE
+Academic ERP Development | PostgreSQL, SQL, Power BI
+Designed PostgreSQL schemas for academic and administrative records. Used SQL to manage records and Power BI to visualize attendance for academic reporting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
+Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Worked on HDR image enhancement and transformer-based image denoising.
+SELECTED PROJECTS
+E-commerce customer analysis
+Cleaned transaction records with Python, Pandas and NumPy. Investigated anomalies and examined purchase distributions to identify customer buying patterns.
+Aadhaar demographic data analysis
+Cleaned demographic records with Python and SQL and explored patterns in the data as a hackathon participant.
+CCTV dataset quality analysis
+Identified a class imbalance that biased YOLOv8 toward car-to-car collisions. Re-annotated and augmented rarer accident classes, retrained the detector and evaluated results by accident type.
+Titanic survival prediction
+Built a classification project to predict passenger survival from Titanic records.
+HACKATHONS & AWARDS
+Two first prizes   |   Doon University hackathons
+Participant   |   Aadhaar Data Science Hackathon
+
+============================================================
+
+Data Science — Data Science Intern
+
+Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
+Review before use — Check the exact job description and list gaps separately.
+
+Harshit Joshi
+Data Science Intern
+Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
+github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
+EDUCATION
+Doon University, Dehradun | 2024–2028
+B.Tech in Computer Science and Engineering | CGPA 8.56/10
+TECHNICAL SKILLS
+SQL, MySQL, PostgreSQL, Power BI, attendance reporting
+Python, Pandas, NumPy, CSV cleaning, exploratory data analysis (EDA)
+Mean, median, mode, Matplotlib, Seaborn, Jupyter, Git
+PROFESSIONAL EXPERIENCE
+Academic ERP Development | PostgreSQL, SQL, Power BI
+Designed PostgreSQL schemas for academic and administrative records. Used SQL to manage records and Power BI to visualize attendance for academic reporting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
+Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Worked on HDR image enhancement and transformer-based image denoising.
+SELECTED PROJECTS
+E-commerce customer analysis
+Cleaned transaction records with Python, Pandas and NumPy. Investigated anomalies and examined purchase distributions to identify customer buying patterns.
+House price prediction
+Built a regression project to estimate house prices from property data.
+AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS product
+Implemented a rule-based advocate recommender that weights experience, redistributes requests as workloads change and rotates among available advocates.
+Sentiment analysis
+Built a text classification project to identify the sentiment expressed in written text.
+Titanic survival prediction
+Built a classification project to predict passenger survival from Titanic records.
+HACKATHONS & AWARDS
+Two first prizes   |   Doon University hackathons
+Participant   |   Aadhaar Data Science Hackathon
+
+============================================================
+
+Machine Learning — Machine Learning Intern
+
+Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
+Review before use — Check the exact job description and list gaps separately.
+
+Harshit Joshi
+Machine Learning Intern
+Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
+github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
+EDUCATION
+Doon University, Dehradun | 2024–2028
+B.Tech in Computer Science and Engineering | CGPA 8.56/10
+TECHNICAL SKILLS
+Python, scikit-learn, linear and logistic regression, decision trees, bagging, boosting
+K-means, DBSCAN, hierarchical clustering, model evaluation
+Pandas, NumPy, CSV, EDA, descriptive statistics, SQL, MySQL, Git
+Separate experiments in reinforcement learning
+PROFESSIONAL EXPERIENCE
+DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
+Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Worked on HDR image enhancement and transformer-based image denoising.
+SELECTED PROJECTS
+AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS product
+Implemented a rule-based advocate recommender that weights experience, redistributes requests as workloads change and rotates among available advocates.
+Neural network from scratch
+Implemented a small neural network from scratch to study how inputs move through layers to produce predictions.
+Sentiment analysis
+Built a text classification project to identify the sentiment expressed in written text.
+Road accident detection in CCTV footage
+Identified a class imbalance that biased YOLOv8 toward car-to-car collisions. Re-annotated and augmented rarer accident classes, retrained the detector and evaluated results by accident type.
+House price prediction
+Built a regression project to estimate house prices from property data.
+HACKATHONS & AWARDS
+Two first prizes   |   Doon University hackathons
+Participant   |   Aadhaar Data Science Hackathon
+
+============================================================
+
+Python Developer — Python Developer Intern
+
+Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
+Review before use — Check the exact job description and list gaps separately.
+
+Harshit Joshi
+Python Developer Intern
+Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
+github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
+EDUCATION
+Doon University, Dehradun | 2024–2028
+B.Tech in Computer Science and Engineering | CGPA 8.56/10
+TECHNICAL SKILLS
+Python, FastAPI, API request handling, SQL, Git, GitHub
+PostgreSQL, MySQL, MongoDB, relational schema design, database integration
+Debugging, code analysis, Pandas, NumPy, Linux, VS Code
+PROFESSIONAL EXPERIENCE
+Academic ERP Development | PostgreSQL, SQL, Power BI
+Designed PostgreSQL schemas for academic and administrative records. Used SQL to manage records and Power BI to visualize attendance for academic reporting.
+Python Tutor | Code analysis and debugging
+Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
+DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
+Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Worked on HDR image enhancement and transformer-based image denoising.
+SELECTED PROJECTS
+AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS product
+Built a FastAPI backend for a legal-information chatbot. Handled API requests, retrieved documents from a vector database and integrated an LLM API.
+Implemented a rule-based advocate recommender that weights experience, redistributes requests as workloads change and rotates among available advocates.
+E-commerce customer analysis
+Cleaned transaction records with Python, Pandas and NumPy. Investigated anomalies and examined purchase distributions to identify customer buying patterns.
+Linear regression from scratch
+Implemented linear regression from scratch to study how a fitted linear model produces numerical predictions.
+HACKATHONS & AWARDS
+Two first prizes   |   Doon University hackathons
+Participant   |   Aadhaar Data Science Hackathon
+
+============================================================
+
+Python Internship — Python Intern
+
+Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
+Review before use — Check the exact job description and list gaps separately.
+
+Harshit Joshi
+Python Intern
+Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
+github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
+EDUCATION
+Doon University, Dehradun | 2024–2028
+B.Tech in Computer Science and Engineering | CGPA 8.56/10
+TECHNICAL SKILLS
+Python, code analysis, tracebacks, breakpoints, stepping, state inspection
+Runtime and logical errors, print debugging, f-strings, Git, GitHub, Linux
+Pandas, NumPy, CSV, SQL, PostgreSQL, VS Code
+PROFESSIONAL EXPERIENCE
+Python Tutor | Code analysis and debugging
+Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
+Academic ERP Development | PostgreSQL, SQL, Power BI
+Designed PostgreSQL schemas for academic and administrative records. Used SQL to manage records and Power BI to visualize attendance for academic reporting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
+Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Worked on HDR image enhancement and transformer-based image denoising.
+SELECTED PROJECTS
+E-commerce customer analysis
+Cleaned transaction records with Python, Pandas and NumPy. Investigated anomalies and examined purchase distributions to identify customer buying patterns.
+Linear regression from scratch
+Implemented linear regression from scratch to study how a fitted linear model produces numerical predictions.
+Custom optical character recognition (OCR)
+Built a custom OCR project to extract text from images.
+HACKATHONS & AWARDS
+Two first prizes   |   Doon University hackathons
+Participant   |   Aadhaar Data Science Hackathon

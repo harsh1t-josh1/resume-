@@ -1,1 +1,7 @@
-Clone the repository with git clone https://github.com/harsh1t-josh1/resume-.git. Open Open_Internship_Report.html in Chrome/Edge; select Preview Resume for a side-by-side view. Each role folder has its master PDF, editable DOCX, copy-paste master prompt, and individual listing PDFs and prompts. All content reflects confirmed work; separate Optional_Project_Build_Ideas.txt gives ideas to complete before adding. The 29 Dec listing snapshot includes conditional and future options, which are not direct open opportunities. The two DRDO dates are corrected as confirmed, general research description omits sensitive details. No submissions made.
+Harshit Joshi | Internship Application Desk
+
+Open Open_Internship_Report.html in Chrome or Edge with all seven folders alongside it. Choose Preview Resume, verify the ID and filename, then use Copy Path and paste it into the Windows file picker. If blocked, select the path and press Ctrl+C. Open PDF and Download PDF work offline.
+
+71 listing resumes and seven editable masters. #08 is a skip notice. Five submitted flags reflect prior records, not new submissions. Resumes are revised copies and may differ from previously submitted documents. Check the original source before applying. Optional project ideas are plans only.
+
+For a personal version, clone https://github.com/harsh1t-josh1/resume-.git and give ChatGPT your own resume, the job description and an appropriate prompt. Replace all candidate details with your own verified evidence.

@@ -1,6 +1,40 @@
-Use my current verified resume as the source and tailor ONE one-page ATS-friendly resume for this role: Odoo ERP Developer Intern.
-Target internship: Odoo ERP Developer Intern at AkshiX. Advertised requirements: UG, Python/XML; pay depends on project deliverables. Confirm guaranteed minimum.. Source/application link: https://unstop.com/internships/odoo-erp-developer-internship-akshix-1875038.
-Keep the existing clean Harvard-style single-column design, prominent name, Education with CGPA 8.56/10 near the top, no summary, consistently readable fonts, and dark turquoise highlighted PROFESSIONAL EXPERIENCE and SELECTED PROJECTS headings.
-Keep my two DRDO IRDE appointments titled Computer Vision Intern: October 2024–January 2025 (Python/OpenCV image filtering, quantization, false-color X-ray visualization, HDR enhancement and image denoising), and August 2025 (general computer-vision research in a controlled setting). Do not change verified dates; keep the safe high-level wording without disclosing sensitive targeting details. Prioritize Python Tutor for Python/AI roles, Academic ERP PostgreSQL/SQL for analytics and database roles, and DRDO for computer vision. Reorder existing entries and the actual selected projects according to the requirements. Include the two Doon University first prizes and Aadhaar hackathon as Participant only.
-Use only my verified qualifications (Python, SQL, Java, C, C++, Pandas, NumPy, MySQL, PostgreSQL, MongoDB, Linux, Git and other actual skills). Highlight relevant completed work; do not claim a new project, framework, metric, certification, employer or task that I have not confirmed. If a requirement is not established, list it separately as a skill gap instead of inventing it.
-Keep the resume title reusable; do not add the target company name to resume content. Export a text-selectable, exactly one-page PDF; keep the role-specific file with this prompt in the existing role folder. Do not create a duplicate nested Resumes folder.
+67 — Odoo ERP Developer Intern
+67. AkshiX · Odoo ERP Developer Intern
+UG, Python/XML; pay depends on project deliverables. Confirm guaranteed minimum.
+https://unstop.com/internships/odoo-erp-developer-internship-akshix-1875038
+Original status: OPEN
+Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
+Review before use — Odoo and XML unverified. Confirm guaranteed pay.
+
+Harshit Joshi
+Odoo ERP Developer Intern
+Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
+github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
+EDUCATION
+Doon University, Dehradun | 2024–2028
+B.Tech in Computer Science and Engineering | CGPA 8.56/10
+TECHNICAL SKILLS
+Python, FastAPI, API request handling, SQL, Git, GitHub
+PostgreSQL, MySQL, MongoDB, relational schema design, database integration
+Debugging, code analysis, Pandas, NumPy, Linux, VS Code
+PROFESSIONAL EXPERIENCE
+Academic ERP Development | PostgreSQL, SQL, Power BI
+Designed PostgreSQL schemas for academic and administrative records. Used SQL to manage records and Power BI to visualize attendance for academic reporting.
+Python Tutor | Code analysis and debugging
+Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
+DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
+Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
+DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Worked on HDR image enhancement and transformer-based image denoising.
+SELECTED PROJECTS
+AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS product
+Implemented a rule-based advocate recommender that weights experience, redistributes requests as workloads change and rotates among available advocates.
+Built a FastAPI backend for a legal-information chatbot. Handled API requests, retrieved documents from a vector database and integrated an LLM API.
+Aadhaar demographic data analysis
+Cleaned demographic records with Python and SQL and explored patterns in the data as a hackathon participant.
+E-commerce customer analysis
+Cleaned transaction records with Python, Pandas and NumPy. Investigated anomalies and examined purchase distributions to identify customer buying patterns.
+HACKATHONS & AWARDS
+Two first prizes   |   Doon University hackathons
+Participant   |   Aadhaar Data Science Hackathon
