@@ -3,8 +3,9 @@
 ≥2 semesters; other institutes ≥8.5 CGPA, NOC; current CGPA 8.56 meets prior published threshold.
 https://spark.iitr.ac.in/
 Original status: WATCH
-Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
 Review before use — Verify 2027 call and NOC. The prior 8.5 cutoff is met.
+
+Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
 
 Harshit Joshi
 Summer Research Internship | Artificial Intelligence
@@ -14,24 +15,29 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Python, pretrained BERT and RoBERTa inference, transformers, OCR
-OpenCV, YOLOv8, ResNet50, PyTorch for medical imaging, model evaluation
-NumPy, Pandas, scikit-learn, Jupyter, Git
+Programming: Python | NumPy | Git | Jupyter
+Deep learning: PyTorch | ResNet50 | Transfer learning | Model evaluation
+Language models: Transformer inference | RAG | LLM APIs | Vector search
+Vision: OpenCV | YOLOv8 | Image classification | Denoising
 PROFESSIONAL EXPERIENCE
-DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
-Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
-DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
+Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
+Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
+Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-Custom optical character recognition (OCR)
-Built a custom OCR project to extract text from images.
-Road accident detection in CCTV footage
-Identified a class imbalance that biased YOLOv8 toward car-to-car collisions. Re-annotated and augmented rarer accident classes, retrained the detector and evaluated results by accident type.
-Neural network from scratch
-Implemented a small neural network from scratch to study how inputs move through layers to produce predictions.
-Medical image analysis
-Trained YOLOv8 to locate tumours in brain MRI scans and built a Streamlit viewer for predictions. Adapted ResNet50 to classify oral cancer images using transfer learning.
+AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
+Built a legal RAG chatbot with FastAPI. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
+Built a multi-agent workflow that uses tools to handle multi-step requests. When retrieval lacked relevant material, the agents used external search and summarized the results.
+Experimented with LoRA, QLoRA and quantization on local language models.
+Integrated Qwen first, then Gemini, and later used Grok as the primary model.
+CCTV Road Accident Detection
+Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
+Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
+Medical Image Analysis
+Trained YOLOv8 to locate tumours in brain MRI scans and displayed predictions in Streamlit.
+Used transfer learning with ResNet50 to classify oral cancer images from clinical and histopathological datasets.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

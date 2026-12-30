@@ -3,8 +3,9 @@
 Coursework, Python scripts, debug/test. Projects/coursework accepted; confirm 2028 batch.
 https://www.insiderone.in/jobs/python-coding-apprentice-intern-at-insiderone-ai-remote-4023631a-57e7-40e2-9438-a2c4d19b2247
 Original status: OPEN
-Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
 Review before use — Prepare a small script walkthrough. Automated tests unverified. Check 2028 cohort eligibility.
+
+Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
 
 Harshit Joshi
 Python Coding Apprentice Intern
@@ -14,26 +15,29 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Python, code analysis, tracebacks, breakpoints, stepping, state inspection
-Runtime and logical errors, print debugging, f-strings, Git, GitHub, Linux
-Pandas, NumPy, CSV, SQL, PostgreSQL, VS Code
+Programming: Python | SQL | Java | C++
+Debugging: Tracebacks | Breakpoints | Stepping | State inspection
+Data & APIs: Pandas | CSV | PostgreSQL | FastAPI
+Tools: Git | GitHub | Linux | VS Code
 PROFESSIONAL EXPERIENCE
-Python Tutor | Code analysis and debugging
+Python Tutor | Programming and debugging
 Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
-DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
-Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
-DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
+Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
+Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
+Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-Linear regression from scratch
-Implemented linear regression from scratch to study how a fitted linear model produces numerical predictions.
-E-commerce customer analysis
-Cleaned transaction records with Python, Pandas and NumPy. Investigated anomalies and examined purchase distributions to identify customer buying patterns.
-Neural network from scratch
-Implemented a small neural network from scratch to study how inputs move through layers to produce predictions.
-Custom optical character recognition (OCR)
-Built a custom OCR project to extract text from images.
+Linear Regression from Scratch
+Implemented linear regression without relying on a prebuilt regression estimator.
+Combined input values with fitted coefficients to produce numerical predictions.
+E-commerce Customer Analysis
+Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
+Examined purchase distributions to identify patterns in customer buying behavior.
+Neural Network from Scratch
+Implemented a small neural network from scratch to study how layers transform inputs.
+Computed intermediate layer outputs and passed them forward to generate predictions.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

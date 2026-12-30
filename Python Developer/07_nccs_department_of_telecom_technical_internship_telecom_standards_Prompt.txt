@@ -1,39 +1,43 @@
-7 — Technical Internship | Telecom Standards
 07. NCCS / Department of Telecom · Technical internship — telecom standards
-Third/fourth-year CSE/IT related engineering ≥60%; college recommendation. Below outstation stipend threshold; adjacent standards role.
-https://nccs.gov.in/public/latest_updates/Intern%20notification%20Q1%20Jan-March%202027%20signed.pdf
+Official notice — https://nccs.gov.in/public/latest_updates/Intern%20notification%20Q1%20Jan-March%202027%20signed.pdf
 Original status: WATCH
-Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
-Review before use — College recommendation and telecom standards experience need checking. Verify travel cost.
+Review before use — College recommendation required. Confirm travel costs. Telecom equipment testing and certification experience are unverified.
+
+Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
 
 Harshit Joshi
-Technical Internship | Telecom Standards
+Technical Intern | Telecom Security Assurance Standards
 Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
 github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
 EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Python, SQL, C++, Git, Linux, OpenCV
-Image processing, data analysis, technical research
-Pandas, NumPy, PostgreSQL, MySQL, Matplotlib
-PROFESSIONAL EXPERIENCE
-DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
-Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
-DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
-Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Security: Network security fundamentals | Web application firewalls (WAF)
+Programming: Python | Linux | Git | SQL
+Assessment: Authorized security testing | Vulnerability assessment | API security
+Analysis: Audit log review | Authentication | OSINT | Metadata analysis
+Web security: Web application security | Security data analysis | Access controls
+RELEVANT EXPERIENCE
+Authorized Web Application Security Assessment — University Project
+Identified weaknesses in web application security controls during an authorized assessment in a university lab.
+Studied how web application firewalls help protect applications from malicious requests.
+Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
+Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
+Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
+Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
+Used Python and OpenCV for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
-Academic ERP Development | PostgreSQL, SQL, Power BI
-Designed PostgreSQL schemas for academic and administrative records. Used SQL to manage records and Power BI to visualize attendance for academic reporting.
 SELECTED PROJECTS
-Free-space optical communication | Research report
-Studied optical communication system architecture and how atmospheric conditions limit transmission compared with radio links.
-Road accident detection in CCTV footage
-Identified a class imbalance that biased YOLOv8 toward car-to-car collisions. Re-annotated and augmented rarer accident classes, retrained the detector and evaluated results by accident type.
-Security alert classification
-Used pretrained BERT and RoBERTa for inference and text feature extraction to classify security alerts.
-E-commerce customer analysis
-Cleaned transaction records with Python, Pandas and NumPy. Investigated anomalies and examined purchase distributions to identify customer buying patterns.
+AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
+Conducted an authorized assessment of the platform. Reviewed audit logs, login and authentication flows, and API access controls.
+Examined how the backend processed requests and handled data. Identified weaknesses to guide secure implementation.
+Security Alert Classifier
+Built a classifier that uses the text of security alerts to distinguish alert categories.
+Ran pretrained BERT and RoBERTa inference to extract text features for classification.
+Free-Space Optical Communication | Research Report
+Studied the architecture of optical communication systems and the effects of atmospheric conditions.
+Compared the limitations of free-space optical links with those of radio communication in a research report.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

@@ -3,8 +3,9 @@
 Course topper or Elite-Gold required; instructor approval and college consent. Virtual internship unpaid and excluded.
 https://nptel.ac.in/internship
 Original status: WATCH
-Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
 Review before use — Course topper or Elite-Gold evidence, instructor consent and college approval required.
+
+Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
 
 Harshit Joshi
 Research Internship | Python and Machine Learning
@@ -14,26 +15,67 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Python, scikit-learn, linear and logistic regression, decision trees, bagging, boosting
-K-means, DBSCAN, hierarchical clustering, model evaluation
-Pandas, NumPy, CSV, EDA, descriptive statistics, SQL, MySQL, Git
+Programming: Python | scikit-learn | NumPy | Pandas | Git
+Supervised ML: Linear and logistic regression | Decision trees | Bagging | Boosting
+Clustering: K-means | DBSCAN | Hierarchical clustering
+Analysis: Model evaluation | Exploratory data analysis | Descriptive statistics
 PROFESSIONAL EXPERIENCE
-Python Tutor | Code analysis and debugging
+Python Tutor | Programming and debugging
 Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
-DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
-Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
-DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
+Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
+Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
+Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-Linear regression from scratch
-Implemented linear regression from scratch to study how a fitted linear model produces numerical predictions.
-Neural network from scratch
-Implemented a small neural network from scratch to study how inputs move through layers to produce predictions.
-House price prediction
-Built a regression project to estimate house prices from property data.
-Road accident detection in CCTV footage
-Identified a class imbalance that biased YOLOv8 toward car-to-car collisions. Re-annotated and augmented rarer accident classes, retrained the detector and evaluated results by accident type.
+Linear Regression from Scratch
+Implemented linear regression without relying on a prebuilt regression estimator.
+Combined input values with fitted coefficients to produce numerical predictions.
+CCTV Road Accident Detection
+Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
+Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
+Neural Network from Scratch
+Implemented a small neural network from scratch to study how layers transform inputs.
+Computed intermediate layer outputs and passed them forward to generate predictions.
+HACKATHONS & AWARDS
+Two first prizes   |   Doon University hackathons
+Participant   |   Aadhaar Data Science Hackathon
+Review before use — Course topper or Elite-Gold evidence, instructor consent and college approval required.
+
+Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
+
+Harshit Joshi
+Research Internship | Python and Machine Learning
+Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
+github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
+EDUCATION
+Doon University, Dehradun | 2024–2028
+B.Tech in Computer Science and Engineering | CGPA 8.56/10
+TECHNICAL SKILLS
+Programming: Python | scikit-learn | NumPy | Pandas | Git
+Supervised ML: Linear and logistic regression | Decision trees | Bagging | Boosting
+Clustering: K-means | DBSCAN | Hierarchical clustering
+Analysis: Model evaluation | Exploratory data analysis | Descriptive statistics
+PROFESSIONAL EXPERIENCE
+Python Tutor | Programming and debugging
+Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
+Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
+Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
+Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
+Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
+Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
+Worked on HDR image enhancement and transformer-based image denoising.
+SELECTED PROJECTS
+Free-Space Optical Communication | Research Report
+Studied the architecture of optical communication systems and the effects of atmospheric conditions.
+Compared the limitations of free-space optical links with those of radio communication in a research report.
+CCTV Road Accident Detection
+Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
+Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
+Linear Regression from Scratch
+Implemented linear regression without relying on a prebuilt regression estimator.
+Combined input values with fitted coefficients to produce numerical predictions.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

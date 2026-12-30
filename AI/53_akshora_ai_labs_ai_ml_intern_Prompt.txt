@@ -3,8 +3,9 @@
 Pursuing B.Tech eligible; Python/Pandas/NumPy.
 https://akshoraailabs.com/careers/internships/ai-ml-intern
 Original status: OPEN
-Prepare a reusable one-page A4 resume for this role using only the evidence below. Start with education. Preserve the contact details, dates, awards and both internship titles. Keep the single column, teal experience and project headings, and selectable text. Omit a summary and the target employer name. Keep AdvoIn only in Selected Projects and describe its recommendation logic as weighted rules. No invented skills, metrics, deployment claims or sensitive details. Separate missing evidence from the resume.
 Review before use — TensorFlow and advanced framework experience unverified.
+
+Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
 
 Harshit Joshi
 AI/ML Intern
@@ -14,28 +15,33 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Python, scikit-learn, linear and logistic regression, decision trees, bagging, boosting
-K-means, DBSCAN, hierarchical clustering, model evaluation
-Pandas, NumPy, CSV, EDA, descriptive statistics, SQL, MySQL, Git
+Programming: Python | Pandas | NumPy | Git | FastAPI
+Machine learning: scikit-learn | Regression | Classification | Model evaluation
+Modeling: Decision trees | Bagging | Boosting | K-means | DBSCAN
+AI systems: RAG | LLM APIs | Vector retrieval | Tool-using agents
 PROFESSIONAL EXPERIENCE
-Academic ERP Development | PostgreSQL, SQL, Power BI
-Designed PostgreSQL schemas for academic and administrative records. Used SQL to manage records and Power BI to visualize attendance for academic reporting.
-DRDO, IRDE, Dehradun | Computer Vision Intern | August 2025
-Worked on a real-time computer vision research prototype using YOLO, MediaPipe and Haar cascades in a controlled research setting.
-DRDO, IRDE, Dehradun | Computer Vision Intern | October 2024–January 2025
+Academic ERP Development | PostgreSQL | SQL | Power BI
+Designed PostgreSQL schemas for academic and administrative records, managed data with SQL and built Power BI attendance reports.
+Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
+Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
+Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
+Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-E-commerce customer analysis
-Cleaned transaction records with Python, Pandas and NumPy. Investigated anomalies and examined purchase distributions to identify customer buying patterns.
-Road accident detection in CCTV footage
-Identified a class imbalance that biased YOLOv8 toward car-to-car collisions. Re-annotated and augmented rarer accident classes, retrained the detector and evaluated results by accident type.
-Titanic survival prediction
-Built a classification project to predict passenger survival from Titanic records.
-AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS product
-Implemented a rule-based advocate recommender that weights experience, redistributes requests as workloads change and rotates among available advocates.
-Neural network from scratch
-Implemented a small neural network from scratch to study how inputs move through layers to produce predictions.
+AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
+Built a legal RAG chatbot with FastAPI. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
+Built a multi-agent workflow that uses tools to handle multi-step requests. When retrieval lacked relevant material, the agents used external search and summarized the results.
+Experimented with LoRA, QLoRA and quantization on local language models.
+Integrated Qwen first, then Gemini, and later used Grok as the primary model.
+Built a rule-based advocate recommender that scores candidates by weighting their experience.
+Redistributed requests as workloads changed and rotated assignments among available advocates.
+E-commerce Customer Analysis
+Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
+Examined purchase distributions to identify patterns in customer buying behavior.
+Neural Network from Scratch
+Implemented a small neural network from scratch to study how layers transform inputs.
+Computed intermediate layer outputs and passed them forward to generate predictions.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon
