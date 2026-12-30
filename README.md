@@ -4,11 +4,17 @@ Search internship listings and compare each role’s requirements with a tailore
 
 ![Internship Application Desk showing search filters, a UIDAI internship listing on the left, and its tailored resume on the right](./Screenshot%202026-12-30%20121530.png)
 
-## Open the dashboard
+## Clone the project and make it your own
 
-1. [Download the repository as a ZIP](https://github.com/harsh1t-josh1/resume-/archive/refs/heads/main.zip) or choose **Code → Download ZIP** on GitHub.
-2. Extract the entire archive. Keep the role folders alongside `Open_Internship_Report.html` so the links to resumes and prompts work.
-3. Open `Open_Internship_Report.html` in Chrome or Edge. No installation or local server is required.
+```bash
+git clone https://github.com/harsh1t-josh1/resume-.git
+```
+
+Open `Open_Internship_Report.html` in the cloned folder with Chrome or Edge. Choose a listing and click **Prompt**.
+
+Paste the prompt into ChatGPT with your own resume and the job description. Ask ChatGPT to personalize it for you.
+
+> Tailor my resume to this internship. Use the example for formatting and my resume for all personal details, skills, and experience. Ask me about anything missing and keep the result to one page.
 
 ## Review a listing
 
