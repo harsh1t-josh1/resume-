@@ -1,0 +1,31 @@
+OPTIONAL PROJECTS — NOT COMPLETED EXPERIENCE
+
+Only add a project to a resume after you personally build, test and can explain it. These ideas are not included as completed claims.
+
+Data Analytics
+Retail sales and customer cohort dashboard
+Use the public UCI Online Retail dataset; clean returns and missing records, calculate monthly sales, repeat purchase rates and cohort retention, then deliver a SQL query set, notebook and dashboard.
+
+Data Science
+Customer churn prediction
+Use the public IBM Telco churn dataset; split train/test before preprocessing, compare logistic regression and tree models, evaluate precision/recall and ROC-AUC, and document leakage checks.
+
+Machine Learning
+End-to-end tabular ML benchmark
+Use a public bike-sharing dataset; build regression baselines, compare models with cross-validation, inspect residuals and publish a reproducible notebook and model card.
+
+AI
+Document question-answering evaluation
+Build a small retrieval-augmented question-answering demo using public policy documents; add citations, abstention and a held-out evaluation set.
+
+Computer Vision
+Waste image classification
+Use a public waste-image dataset; audit class distribution, train a baseline transfer-learning classifier, test on held-out images and report per-class metrics and failure examples.
+
+Python Internship
+Python data validation CLI
+Build a CLI for CSV validation, missing-value checks, schema checks and summary reports; add unit tests and logging, package and document usage.
+
+Python Developer
+Inventory REST API
+Build a Python FastAPI CRUD API with PostgreSQL, validation, pagination, unit tests and clear API documentation; include reproducible local setup.
