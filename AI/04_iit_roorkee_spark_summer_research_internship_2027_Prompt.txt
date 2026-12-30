@@ -15,10 +15,12 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | NumPy | Git | Jupyter
-Deep learning: PyTorch | ResNet50 | Transfer learning | Model evaluation
-Language models: Transformer inference | RAG | LLM APIs | Vector search
-Vision: OpenCV | YOLOv8 | Image classification | Denoising
+Programming: Python | NumPy | Pandas | scikit-learn | PyTorch
+Computer Vision: OpenCV | YOLOv8 | Haar Cascades | MediaPipe
+Deep Learning: TensorFlow | CNNs | ResNet50 | Transformers
+AI & LLMs: RAG | Vector retrieval | Tool-using agents | LoRA | QLoRA
+Backend: FastAPI | LLM APIs | Request handling
+Tools: Git | Linux | Jupyter
 PROFESSIONAL EXPERIENCE
 Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
 Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
@@ -28,16 +30,17 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a legal RAG chatbot with FastAPI. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
-Built a multi-agent workflow that uses tools to handle multi-step requests. When retrieval lacked relevant material, the agents used external search and summarized the results.
+Built a FastAPI backend for a legal RAG chatbot. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
+Built a multi-agent workflow with connected search tools. When retrieval returned insufficient context, the agents used external search and summarized the results.
+Integrated LLM APIs, starting with Qwen, then Gemini and now primarily Grok.
 Experimented with LoRA, QLoRA and quantization on local language models.
-Integrated Qwen first, then Gemini, and later used Grok as the primary model.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
-Medical Image Analysis
-Trained YOLOv8 to locate tumours in brain MRI scans and displayed predictions in Streamlit.
-Used transfer learning with ResNet50 to classify oral cancer images from clinical and histopathological datasets.
+Brain Tumor Detection — MRI / YOLO
+Prepared brain MRI scans and manually annotated bounding boxes around tumors.
+Trained and evaluated a YOLOv8 detector in PyTorch and visualized predictions in Streamlit.
+CCTV Road Accident Detection & Emergency Alert System
+Built a real-time collision detection pipeline for CCTV video using YOLOv8, OpenCV and MediaPipe.
+Addressed bias toward car-to-car collisions by annotating and augmenting rare accident classes, retraining YOLOv8 and evaluating detections by class.
+Designed an emergency notification workflow to alert police and hospital responders after a detected collision.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

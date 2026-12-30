@@ -31,15 +31,15 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
 Neural Network from Scratch
-Implemented a small neural network from scratch to study how layers transform inputs.
-Computed intermediate layer outputs and passed them forward to generate predictions.
+Built a small neural network by implementing the computations for each layer.
+Passed the output of each layer into the next to compute predictions in a forward pass.
 Linear Regression from Scratch
-Implemented linear regression without relying on a prebuilt regression estimator.
-Combined input values with fitted coefficients to produce numerical predictions.
+Implemented linear regression from scratch by combining feature values with fitted coefficients.
+Built a separate house price predictor using property attributes to estimate a continuous price.
+Security Alert Classifier
+Built a classifier that uses the text of security alerts to distinguish alert categories.
+Ran pretrained BERT and RoBERTa inference to extract text features for classification.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

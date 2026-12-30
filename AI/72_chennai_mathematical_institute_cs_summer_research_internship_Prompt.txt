@@ -16,7 +16,7 @@ Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
 Programming: Python | C++ | SQL | Git | Debugging
-Foundations: Numerical prediction | Linear models | Classification
+Foundations: Linear regression | Classification | Neural networks
 Modeling: Linear regression | Classification | Neural networks | scikit-learn
 Analysis: NumPy | Pandas | Model evaluation
 PROFESSIONAL EXPERIENCE
@@ -30,11 +30,11 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 Linear Regression from Scratch
-Implemented linear regression without relying on a prebuilt regression estimator.
-Combined input values with fitted coefficients to produce numerical predictions.
+Implemented linear regression from scratch by combining feature values with fitted coefficients.
+Built a separate house price predictor using property attributes to estimate a continuous price.
 Neural Network from Scratch
-Implemented a small neural network from scratch to study how layers transform inputs.
-Computed intermediate layer outputs and passed them forward to generate predictions.
+Built a small neural network by implementing the computations for each layer.
+Passed the output of each layer into the next to compute predictions in a forward pass.
 Free-Space Optical Communication | Research Report
 Studied the architecture of optical communication systems and the effects of atmospheric conditions.
 Compared the limitations of free-space optical links with those of radio communication in a research report.

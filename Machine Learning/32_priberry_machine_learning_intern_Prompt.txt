@@ -15,10 +15,11 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | scikit-learn | NumPy | Pandas | Git
+Programming: Python | NumPy | Pandas | scikit-learn
 Supervised ML: Linear and logistic regression | Decision trees | Bagging | Boosting
 Clustering: K-means | DBSCAN | Hierarchical clustering
-Analysis: Exploratory data analysis | Descriptive statistics | Model evaluation
+Experiments: Reinforcement learning | Neural networks from scratch
+Evaluation: Model evaluation | Descriptive statistics | Exploratory data analysis
 PROFESSIONAL EXPERIENCE
 Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
 Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
@@ -27,15 +28,16 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-House Price Prediction
-Built a regression project to estimate house prices from property data.
-Used property attributes as inputs and produced a numerical price estimate for each prediction.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
+House Price Prediction and Titanic Survival Classification
+Used Python and scikit-learn to model house prices as a continuous target from property attributes.
+Built a binary classifier for Titanic passenger records to predict survival from passenger features.
+Implemented linear regression from scratch by combining weighted input features to calculate a continuous prediction.
+Neural Network from Scratch
+Built a small neural network by implementing the computations for each layer.
+Passed the output of each layer into the next to compute predictions in a forward pass.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

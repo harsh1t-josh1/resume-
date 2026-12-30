@@ -17,7 +17,7 @@ B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
 Debugging: Tracebacks | Breakpoints | Stepping | State inspection
 Programming: Python | SQL | Java | C++
-Data & APIs: Pandas | CSV | PostgreSQL | FastAPI
+Data & APIs: FastAPI | PostgreSQL | Pandas | CSV
 Tools: Git | GitHub | Linux | VS Code
 PROFESSIONAL EXPERIENCE
 Python Tutor | Programming and debugging
@@ -30,16 +30,17 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 Linear Regression from Scratch
-Implemented linear regression without relying on a prebuilt regression estimator.
-Combined input values with fitted coefficients to produce numerical predictions.
+Implemented linear regression from scratch by combining feature values with fitted coefficients.
+Built a separate house price predictor using property attributes to estimate a continuous price.
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a FastAPI backend that handles legal queries, retrieves documents from a vector database and calls an LLM API.
-Reviewed authentication flows, API access controls and audit logs during an authorized assessment.
+Built a FastAPI backend to handle chatbot requests and retrieve legal documents from a vector database.
+Integrated LLM APIs to summarize retrieved material and connected agents to external search when local results were insufficient.
+Reviewed authentication flows, API access controls and audit logs in an authorized assessment.
 Built a rule-based advocate recommender that scores candidates by weighting their experience.
 Redistributed requests as workloads changed and rotated assignments among available advocates.
 Neural Network from Scratch
-Implemented a small neural network from scratch to study how layers transform inputs.
-Computed intermediate layer outputs and passed them forward to generate predictions.
+Built a small neural network by implementing the computations for each layer.
+Passed the output of each layer into the next to compute predictions in a forward pass.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

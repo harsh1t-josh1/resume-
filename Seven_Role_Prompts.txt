@@ -11,10 +11,12 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | FastAPI | API integration | Git
-Language models: LLM APIs | Tool-using agents | LoRA | QLoRA | Quantization
-Retrieval: Retrieval-augmented generation (RAG) | Vector search | Summarization
-Databases: PostgreSQL | MySQL | MongoDB | SQL
+Programming: Python | SQL | Pandas | NumPy | scikit-learn
+AI & LLMs: Multi-agent systems | LoRA | QLoRA | Quantization
+Retrieval: RAG | Vector search | External search | Summarization
+Backend: FastAPI | LLM APIs | API request handling
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
+Tools: Git | Linux | Jupyter
 PROFESSIONAL EXPERIENCE
 Python Tutor | Programming and debugging
 Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
@@ -26,15 +28,13 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a legal RAG chatbot with FastAPI. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
-Built a multi-agent workflow that uses tools to handle multi-step requests. When retrieval lacked relevant material, the agents used external search and summarized the results.
+Built a FastAPI backend for a legal RAG chatbot. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
+Built a multi-agent workflow with connected search tools. When retrieval returned insufficient context, the agents used external search and summarized the results.
+Integrated LLM APIs, starting with Qwen, then Gemini and now primarily Grok.
 Experimented with LoRA, QLoRA and quantization on local language models.
-Integrated Qwen first, then Gemini, and later used Grok as the primary model.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
 Security Alert Classifier
 Built a classifier that uses the text of security alerts to distinguish alert categories.
 Ran pretrained BERT and RoBERTa inference to extract text features for classification.
@@ -58,10 +58,11 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | C++ | Git | Linux
-Computer vision: OpenCV | YOLOv8 | MediaPipe | Haar cascades | Image processing
-Deep learning: PyTorch | ResNet50 | Transfer learning | Image classification
-Evaluation: Image annotation | Data augmentation | Detection evaluation
+Computer Vision: OpenCV | YOLOv8 | Haar Cascades | MediaPipe
+Deep Learning: TensorFlow | CNNs | ResNet50 | Transformers
+Programming: Python | NumPy | Pandas | scikit-learn | PyTorch
+Image analysis: Bounding box annotation | Augmentation | Transfer learning
+Tools: Git | Jupyter | Streamlit
 PROFESSIONAL EXPERIENCE
 Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
 Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
@@ -70,15 +71,16 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-Brain Tumour Detection in MRI Scans
-Trained a YOLOv8 detector in PyTorch to locate tumours in brain MRI scans.
-Built a Streamlit application to run inference and visualize predicted locations on scans.
-Oral Cancer Image Classification
-Built an image classifier for oral cancer using clinical and histopathological images.
-Adapted a pretrained ResNet50 network to the medical images through transfer learning.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
+CCTV Road Accident Detection & Emergency Alert System
+Built a real-time collision detection pipeline for CCTV video using YOLOv8, OpenCV and MediaPipe.
+Addressed bias toward car-to-car collisions by annotating and augmenting rare accident classes, retraining YOLOv8 and evaluating detections by class.
+Designed an emergency notification workflow to alert police and hospital responders after a detected collision.
+Brain Tumor Detection — MRI / YOLO
+Prepared brain MRI scans and manually annotated bounding boxes around tumors.
+Trained and evaluated a YOLOv8 detector in PyTorch and visualized predictions in Streamlit.
+Oral Cancer Image Classification — ResNet50
+Preprocessed clinical and histopathological images for an oral cancer classification task.
+Adapted a pretrained ResNet50 convolutional network through transfer learning to classify the images.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon
@@ -99,10 +101,10 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Data analysis: Python | Pandas | NumPy | CSV cleaning | Exploratory data analysis
-Databases: SQL | MySQL | PostgreSQL
-Statistics: Descriptive statistics | Mean | Median | Mode
-Visualization: Power BI | Matplotlib | Seaborn | Jupyter
+Data analysis: Python | Pandas | NumPy | CSV | Exploratory data analysis
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
+Visualization: Power BI | Matplotlib | Seaborn
+Modeling: scikit-learn | Linear and logistic regression | Decision trees
 PROFESSIONAL EXPERIENCE
 Academic ERP Development | PostgreSQL | SQL | Power BI
 Managed academic records in PostgreSQL with SQL and visualized attendance data in Power BI for reporting.
@@ -113,15 +115,15 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
+E-commerce Exploratory Data Analysis
+Cleaned transaction records with Python, Pandas and NumPy. Checked missing values and investigated anomalies before calculating the mean, median and mode.
+Plotted purchase distributions with Matplotlib and Seaborn to identify patterns in customer behavior.
+House Price Prediction and Titanic Survival Classification
+Used Python and scikit-learn to model house prices as a continuous target from property attributes.
+Built a binary classifier for Titanic passenger records to predict survival from passenger features.
 Aadhaar Demographic Data Analysis
 Used Python and SQL to clean demographic records for the Aadhaar Data Science Hackathon.
 Explored the cleaned data to identify patterns in the distribution of demographic records.
-CCTV Dataset Quality and Class Imbalance
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon
@@ -142,10 +144,12 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Data analysis: Python | SQL | Pandas | NumPy | CSV | Exploratory data analysis
-Statistics: Mean | Median | Mode | Linear and logistic regression
-Machine learning: scikit-learn | Decision trees | Bagging | Boosting | Model evaluation
+Data science: Python | SQL | Pandas | NumPy | scikit-learn
+Supervised ML: Linear and logistic regression | Decision trees | Bagging | Boosting
 Clustering: K-means | DBSCAN | Hierarchical clustering
+Experiments: Reinforcement learning | Neural networks from scratch
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
+Analysis: Descriptive statistics | Matplotlib | Seaborn | Power BI
 PROFESSIONAL EXPERIENCE
 Academic ERP Development | PostgreSQL | SQL | Power BI
 Managed academic records in PostgreSQL with SQL and visualized attendance data in Power BI for reporting.
@@ -156,15 +160,17 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
-House Price Prediction
-Built a regression project to estimate house prices from property data.
-Used property attributes as inputs and produced a numerical price estimate for each prediction.
+E-commerce Exploratory Data Analysis
+Cleaned transaction records with Python, Pandas and NumPy. Checked missing values and investigated anomalies before calculating the mean, median and mode.
+Plotted purchase distributions with Matplotlib and Seaborn to identify patterns in customer behavior.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
+Regression, Classification and Clustering
+Used Python and scikit-learn to model house prices as a continuous target from property attributes.
+Built a binary classifier for Titanic passenger records to predict survival from passenger features.
+Implemented linear regression from scratch by combining weighted input features to calculate a continuous prediction.
+Grouped unlabeled observations with K-means, DBSCAN and hierarchical clustering. Ran separate reinforcement learning experiments.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon
@@ -185,11 +191,11 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | scikit-learn | NumPy | Pandas | Git
+Programming: Python | NumPy | Pandas | scikit-learn
 Supervised ML: Linear and logistic regression | Decision trees | Bagging | Boosting
 Clustering: K-means | DBSCAN | Hierarchical clustering
-Analysis: Exploratory data analysis | Descriptive statistics | Model evaluation
 Experiments: Reinforcement learning | Neural networks from scratch
+Evaluation: Model evaluation | Descriptive statistics | Exploratory data analysis
 PROFESSIONAL EXPERIENCE
 Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
 Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
@@ -198,15 +204,16 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
-House Price Prediction
-Built a regression project to estimate house prices from property data.
-Used property attributes as inputs and produced a numerical price estimate for each prediction.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
+Neural Network from Scratch
+Built a small neural network by implementing the computations for each layer.
+Passed the output of each layer into the next to compute predictions in a forward pass.
+Supervised and Unsupervised Learning
+Implemented linear regression from scratch and used scikit-learn for decision trees, bagging and boosting.
+Explored how K-means, DBSCAN and hierarchical clustering group unlabeled observations.
+Ran separate reinforcement learning experiments to explore learning from feedback.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon
@@ -227,9 +234,9 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | SQL | Java | C++
+Backend: FastAPI | Database integration | API request handling
 Backend: FastAPI | API request handling | Database integration
-Databases: PostgreSQL | MySQL | MongoDB | Relational schema design
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
 Tools: Git | GitHub | Linux | VS Code | Python debugging
 PROFESSIONAL EXPERIENCE
 Academic ERP Development | PostgreSQL | SQL | Power BI
@@ -244,15 +251,15 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a FastAPI backend that handles legal queries, retrieves documents from a vector database and calls an LLM API.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
+Built a FastAPI backend to handle chatbot requests and retrieve legal documents from a vector database.
+Integrated LLM APIs to summarize retrieved material and connected agents to external search when local results were insufficient.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
+CCTV Road Accident Detection & Emergency Alert System
+Built a real-time collision detection pipeline for CCTV video using YOLOv8, OpenCV and MediaPipe.
+Addressed bias toward car-to-car collisions by annotating and augmenting rare accident classes, retraining YOLOv8 and evaluating detections by class.
+Designed an emergency notification workflow to alert police and hospital responders after a detected collision.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon
@@ -275,7 +282,7 @@ B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
 Programming: Python | SQL | Java | C++
 Debugging: Tracebacks | Breakpoints | Stepping | State inspection
-Data & APIs: Pandas | CSV | PostgreSQL | FastAPI
+Data & APIs: SQL | PostgreSQL | Pandas | FastAPI
 Tools: Git | GitHub | Linux | VS Code
 PROFESSIONAL EXPERIENCE
 Python Tutor | Programming and debugging
@@ -290,15 +297,14 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 Linear Regression from Scratch
-Implemented linear regression without relying on a prebuilt regression estimator.
-Combined input values with fitted coefficients to produce numerical predictions.
+Implemented linear regression from scratch by combining feature values with fitted coefficients.
+Built a separate house price predictor using property attributes to estimate a continuous price.
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a FastAPI backend that handles legal queries, retrieves documents from a vector database and calls an LLM API.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
+Built a FastAPI backend to handle chatbot requests and retrieve legal documents from a vector database.
+Integrated LLM APIs to summarize retrieved material and connected agents to external search when local results were insufficient.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

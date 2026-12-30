@@ -15,8 +15,8 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Backend: FastAPI | API request handling | Database integration
-Databases: PostgreSQL | MySQL | MongoDB | Relational schema design
+Backend: FastAPI | Request handling | Vector retrieval | LLM APIs
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
 Programming: Python | SQL | Java | C++
 Tools: Git | GitHub | Linux | VS Code | Python debugging
 PROFESSIONAL EXPERIENCE
@@ -32,15 +32,14 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Implemented FastAPI request handling for legal questions and connected the backend to a vector database and an LLM API.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
+Implemented FastAPI request handling for legal questions and connected the backend to a vector database for document retrieval.
+Integrated LLM APIs to summarize retrieved material and connected agents to external search when local results were insufficient.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
+Brain Tumor Detection — MRI / YOLO
+Prepared brain MRI scans and manually annotated bounding boxes around tumors.
+Trained and evaluated a YOLOv8 detector in PyTorch and visualized predictions in Streamlit.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

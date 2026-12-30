@@ -15,48 +15,10 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Data preparation: Python | Pandas | CSV file handling | Cleaning | Exploratory data analysis
-Databases: SQL | MySQL | PostgreSQL
-Statistics: Descriptive statistics | Mean | Median | Mode
-Visualization: Power BI | Matplotlib | Seaborn | Jupyter
-PROFESSIONAL EXPERIENCE
-Academic ERP Development | PostgreSQL | SQL | Power BI
-Managed academic records in PostgreSQL with SQL and visualized attendance data in Power BI for reporting.
-Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
-Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
-Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
-Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
-Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
-Worked on HDR image enhancement and transformer-based image denoising.
-SELECTED PROJECTS
-E-commerce Customer Analysis
-Investigated anomalous transaction records and cleaned the data with Pandas and NumPy.
-Analyzed distributions in the cleaned records to identify patterns in customer purchases.
-Aadhaar Demographic Data Analysis
-Used Python and SQL to clean demographic records for the Aadhaar Data Science Hackathon.
-Explored the cleaned data to identify patterns in the distribution of demographic records.
-Titanic Survival Prediction
-Built a classification project using passenger records from the Titanic dataset.
-Modeled survival as a binary outcome to predict whether a passenger survived.
-HACKATHONS & AWARDS
-Two first prizes   |   Doon University hackathons
-Participant   |   Aadhaar Data Science Hackathon
-Review before use — Excel and Google Sheets are central and unverified. Check 2028 cohort eligibility.
-
-Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
-
-Harshit Joshi
-Data Analyst Intern | Python and SQL
-Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
-github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
-EDUCATION
-Doon University, Dehradun | 2024–2028
-B.Tech in Computer Science and Engineering | CGPA 8.56/10
-TECHNICAL SKILLS
-Tabular data: CSV | Pandas | Python | Data cleaning | Exploratory data analysis
-Querying: SQL | MySQL | PostgreSQL
-Reporting: Power BI | Attendance reporting | Matplotlib | Seaborn
-Statistics: Mean | Median | Mode | Descriptive statistics
+Tabular data: Python | Pandas | NumPy | CSV cleaning | Missing values
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
+Visualization: Power BI | Matplotlib | Seaborn
+Modeling: scikit-learn | Linear and logistic regression | Decision trees
 PROFESSIONAL EXPERIENCE
 Academic ERP Development | PostgreSQL | SQL | Power BI
 Designed relational schemas in PostgreSQL and used SQL to organize academic and administrative records.
@@ -68,15 +30,15 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-E-commerce Customer Analysis
-Investigated anomalous transaction records and cleaned the data with Pandas and NumPy.
-Analyzed distributions in the cleaned records to identify patterns in customer purchases.
+E-commerce Exploratory Data Analysis
+Checked missing values and anomalies in transaction data with Python, Pandas and NumPy. Summarized purchases using the mean, median and mode.
+Plotted purchase distributions with Matplotlib and Seaborn to identify patterns in customer behavior.
 Aadhaar Demographic Data Analysis
 Used Python and SQL to clean demographic records for the Aadhaar Data Science Hackathon.
 Explored the cleaned data to identify patterns in the distribution of demographic records.
-CCTV Dataset Quality and Class Imbalance
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
+House Price Prediction and Titanic Survival Classification
+Used Python and scikit-learn to model house prices as a continuous target from property attributes.
+Built a binary classifier for Titanic passenger records to predict survival from passenger features.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

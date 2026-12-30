@@ -18,7 +18,7 @@ TECHNICAL SKILLS
 Programming: Python | SQL | Scripting | Code analysis
 Data processing: Pandas | NumPy | CSV | Data cleaning
 Development: Git | GitHub | Linux | Python debugging | FastAPI
-Databases: PostgreSQL | MySQL | MongoDB
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
 PROFESSIONAL EXPERIENCE
 Python Tutor | Programming and debugging
 Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
@@ -31,15 +31,15 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-E-commerce Customer Analysis
-Investigated anomalous transaction records and cleaned the data with Pandas and NumPy.
-Analyzed distributions in the cleaned records to identify patterns in customer purchases.
 Aadhaar Demographic Data Analysis
-Used Python and SQL to clean demographic records for the Aadhaar Data Science Hackathon.
-Explored the cleaned data to identify patterns in the distribution of demographic records.
-Linear Regression from Scratch
-Implemented linear regression without relying on a prebuilt regression estimator.
-Combined input values with fitted coefficients to produce numerical predictions.
+Processed demographic records with Python and SQL for the Aadhaar Data Science Hackathon.
+Used the cleaned records to examine patterns across demographic groups.
+AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
+Built a FastAPI backend to handle chatbot requests and retrieve legal documents from a vector database.
+Integrated LLM APIs to summarize retrieved material and connected agents to external search when local results were insufficient.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

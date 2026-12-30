@@ -3,7 +3,7 @@
 Pursuing B.Tech eligible; Python/Pandas/NumPy.
 https://akshoraailabs.com/careers/internships/ai-ml-intern
 Original status: OPEN
-Review before use — TensorFlow and advanced framework experience unverified.
+Review before use — Confirm the required framework depth and assessment format.
 
 Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
 
@@ -15,10 +15,12 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | Pandas | NumPy | Git | FastAPI
-Machine learning: scikit-learn | Regression | Classification | Model evaluation
-Modeling: Decision trees | Bagging | Boosting | K-means | DBSCAN
-AI systems: RAG | LLM APIs | Vector retrieval | Tool-using agents
+Programming: Python | NumPy | Pandas | scikit-learn | PyTorch
+Deep Learning: TensorFlow | CNNs | ResNet50 | Transformers
+Machine learning: Linear and logistic regression | Decision trees | Clustering
+AI & LLMs: RAG | Vector retrieval | Tool-using agents | LoRA | QLoRA
+Backend: FastAPI | LLM APIs | Request handling
+Tools: Git | Linux | Jupyter
 PROFESSIONAL EXPERIENCE
 Academic ERP Development | PostgreSQL | SQL | Power BI
 Designed PostgreSQL schemas for academic and administrative records, managed data with SQL and built Power BI attendance reports.
@@ -30,18 +32,16 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a legal RAG chatbot with FastAPI. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
-Built a multi-agent workflow that uses tools to handle multi-step requests. When retrieval lacked relevant material, the agents used external search and summarized the results.
+Built a FastAPI backend for a legal RAG chatbot. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
+Built a multi-agent workflow with connected search tools. When retrieval returned insufficient context, the agents used external search and summarized the results.
+Integrated LLM APIs, starting with Qwen, then Gemini and now primarily Grok.
 Experimented with LoRA, QLoRA and quantization on local language models.
-Integrated Qwen first, then Gemini, and later used Grok as the primary model.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
 Neural Network from Scratch
-Implemented a small neural network from scratch to study how layers transform inputs.
-Computed intermediate layer outputs and passed them forward to generate predictions.
+Built a small neural network by implementing the computations for each layer.
+Passed the output of each layer into the next to compute predictions in a forward pass.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

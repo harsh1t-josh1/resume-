@@ -15,10 +15,11 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Computer vision: OpenCV | YOLOv8 | MediaPipe | Haar cascades | Image processing
-Programming: Python | C++ | Git | Linux
-Deep learning: PyTorch | ResNet50 | Transfer learning | Image classification
-Evaluation: Image annotation | Data augmentation | Detection evaluation
+Computer Vision: OpenCV | YOLOv8 | Haar Cascades | MediaPipe
+Deep Learning: TensorFlow | CNNs | ResNet50 | Transformers
+Programming: Python | NumPy | Pandas | scikit-learn | PyTorch
+Image analysis: Bounding box annotation | Augmentation | Transfer learning
+Tools: Git | GitHub | Linux | Streamlit
 PROFESSIONAL EXPERIENCE
 Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
 Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
@@ -27,15 +28,16 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-CCTV Road Accident Detection
-Evaluated a YOLOv8 accident detector and traced its bias toward car-to-car collisions to class imbalance.
-Annotated and augmented underrepresented classes, then retrained and checked results by accident type.
-Oral Cancer Image Classification
-Built an image classifier for oral cancer using clinical and histopathological images.
-Adapted a pretrained ResNet50 network to the medical images through transfer learning.
-Brain Tumour Detection in MRI Scans
-Trained a YOLOv8 detector in PyTorch to locate tumours in brain MRI scans.
-Built a Streamlit application to run inference and visualize predicted locations on scans.
+CCTV Road Accident Detection & Emergency Alert System
+Addressed bias toward car-to-car collisions by annotating and augmenting rare accident classes, retraining YOLOv8 and evaluating detections by class.
+Built a real-time collision detection pipeline for CCTV video using YOLOv8, OpenCV and MediaPipe.
+Designed an emergency notification workflow to alert police and hospital responders after a detected collision.
+Oral Cancer Image Classification — ResNet50
+Preprocessed clinical and histopathological images for an oral cancer classification task.
+Adapted a pretrained ResNet50 convolutional network through transfer learning to classify the images.
+Brain Tumor Detection — MRI / YOLO
+Prepared brain MRI scans and manually annotated bounding boxes around tumors.
+Trained and evaluated a YOLOv8 detector in PyTorch and visualized predictions in Streamlit.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

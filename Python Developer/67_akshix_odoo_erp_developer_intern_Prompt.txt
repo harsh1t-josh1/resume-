@@ -15,50 +15,9 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-ERP development: PostgreSQL | SQL | Relational schema design | Database integration
-Databases: PostgreSQL | MySQL | MongoDB | Relational schema design
-Programming: Python | SQL | Java | C++
-Tools: Git | GitHub | Linux | VS Code | Python debugging
-PROFESSIONAL EXPERIENCE
-Academic ERP Development | PostgreSQL | SQL | Power BI
-Designed PostgreSQL schemas for academic and administrative records, managed data with SQL and built Power BI attendance reports.
-Python Tutor | Programming and debugging
-Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
-Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
-Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
-Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
-Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
-Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
-Worked on HDR image enhancement and transformer-based image denoising.
-SELECTED PROJECTS
-AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Implemented FastAPI request handling for legal questions and connected the backend to a vector database and an LLM API.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-Aadhaar Demographic Data Analysis
-Used Python and SQL to clean demographic records for the Aadhaar Data Science Hackathon.
-Explored the cleaned data to identify patterns in the distribution of demographic records.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
-HACKATHONS & AWARDS
-Two first prizes   |   Doon University hackathons
-Participant   |   Aadhaar Data Science Hackathon
-Review before use — Odoo and XML unverified. Confirm guaranteed pay.
-
-Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
-
-Harshit Joshi
-Odoo ERP Developer Intern
-Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
-github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
-EDUCATION
-Doon University, Dehradun | 2024–2028
-B.Tech in Computer Science and Engineering | CGPA 8.56/10
-TECHNICAL SKILLS
 Programming: Python | SQL | Git | Linux
 ERP development: Relational schema design | Academic records | Attendance reporting
-Databases: PostgreSQL | MySQL | MongoDB
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
 Backend: FastAPI | API request handling | Database integration
 PROFESSIONAL EXPERIENCE
 Academic ERP Development | PostgreSQL | SQL | Power BI
@@ -74,15 +33,14 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Implemented FastAPI request handling for legal questions and connected the backend to a vector database and an LLM API.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
+Built a FastAPI backend to handle chatbot requests and retrieve legal documents from a vector database.
+Integrated LLM APIs to summarize retrieved material and connected agents to external search when local results were insufficient.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
 Aadhaar Demographic Data Analysis
 Used Python and SQL to clean demographic records for the Aadhaar Data Science Hackathon.
 Explored the cleaned data to identify patterns in the distribution of demographic records.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

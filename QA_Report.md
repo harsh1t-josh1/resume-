@@ -6,7 +6,7 @@ The dashboard covers 72 original listings. The 71 tailored resumes and seven reu
 
 All 78 resume PDFs have one selectable A4 page. Checks covered aligned skills, both DRDO titles and dates, the two August bullets, unchanged October bullets, project content and order, awards, margins and text overlap. The 233 projects have at least two bullets each. Aadhaar is listed as participation. No official evidence of fifth place was available.
 
-All 78 individual prompts, the combined master prompts and eight existing Word sources were updated. Word paginated all eight sources as one page each. The index, filenames, original source links and 72 dashboard mappings were retained. The separate not-tailored-resumes collection and previously created archives were excluded from this revision.
+This revision changed 69 listing resumes and seven masters, their 76 prompts, seven Word masters, the combined prompts, the dashboard and this report. The approved security resumes #06 and #07 were preserved. All 78 individual prompts matched their PDFs. Word paginated all eight existing sources as one page each. The index, filenames, original source links and 72 dashboard mappings were retained. The separate not-tailored-resumes collection and previously created archives were excluded from this revision.
 
 ## Review B — Estimated ATS fit
 
@@ -19,16 +19,18 @@ Scores are internal estimates for the 71 listing-specific resumes. The seven mas
 | Machine readability | 20 | Extractable text, recognizable headings and reading order |
 | Specificity and readability | 15 | Concrete evidence, concision and role focus |
 
-The median was 84/100. The range was 56–95. All four initial scores below 60 were reviewed again after revision.
+The median was **85/100**, with scores from 57 to 97. Of the 71 scored listings, 70 reached 60 or above. #03 was reassessed after moving model evaluation ahead of the research report. Its estimate rose from 55 to 57. Neither project establishes the required course result or approvals.
 
-| Listing | Initial | Final | Remaining issue |
-|---|---:|---:|---|
-| #03 NPTEL | 52 | 56 | Course topper or Elite-Gold evidence, instructor approval and college consent |
-| #12 Python Tooling | 58 | 62 | CLI, software logging and automated tests |
-| #34 Excel Data Analyst | 58 | 62 | Excel and Google Sheets experience |
-| #70 Frontier Research | 59 | 64 | Advanced PyTorch, proposal and undergraduate eligibility |
+| Listing | Final estimate | Remaining issue |
+|---|---:|---|
+| #03 NPTEL | 57 | Course topper or Elite-Gold evidence, instructor approval and college consent |
+| #12 Python Tooling | 63 | CLI, software logging and automated tests |
+| #34 Excel Data Analyst | 64 | Excel and Google Sheets experience |
+| #52 Python Development | 64 | Django, Flask and automated testing |
+| #67 Odoo ERP | 67 | Odoo, XML and guaranteed pay |
+| #70 Frontier Research | 66 | Advanced transformer implementation, proposal and undergraduate eligibility |
 
-Other checks include Doon University nomination for #02 and eligibility for #64, Django and Flask for #52, and Odoo and XML for #67. No unsupported qualifications were added to close gaps.
+Doon University nomination for #02 and institute eligibility for #64 remain unresolved. Open the individual dashboard cards for the full score breakdown and evidence gaps.
 
 ## Source limitations
 

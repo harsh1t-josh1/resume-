@@ -15,48 +15,12 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | NumPy | Git | Jupyter
-Deep learning: PyTorch | ResNet50 | Transfer learning | Model evaluation
-Transformers: Pretrained inference | LoRA | QLoRA | Quantization
-Vision: OpenCV | YOLOv8 | Image classification | Denoising
-PROFESSIONAL EXPERIENCE
-Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
-Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
-Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
-Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
-Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
-Worked on HDR image enhancement and transformer-based image denoising.
-SELECTED PROJECTS
-AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a legal RAG chatbot with FastAPI. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
-Built a multi-agent workflow that uses tools to handle multi-step requests. When retrieval lacked relevant material, the agents used external search and summarized the results.
-Experimented with LoRA, QLoRA and quantization on local language models.
-Integrated Qwen first, then Gemini, and later used Grok as the primary model.
-Security Alert Classifier
-Built a classifier that uses the text of security alerts to distinguish alert categories.
-Ran pretrained BERT and RoBERTa inference to extract text features for classification.
-Medical Image Analysis
-Trained YOLOv8 to locate tumours in brain MRI scans and displayed predictions in Streamlit.
-Used transfer learning with ResNet50 to classify oral cancer images from clinical and histopathological datasets.
-HACKATHONS & AWARDS
-Two first prizes   |   Doon University hackathons
-Participant   |   Aadhaar Data Science Hackathon
-Review before use — Advanced PyTorch, research proposal, UG eligibility and stipend unresolved.
-
-Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
-
-Harshit Joshi
-Frontier Research Internship
-Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
-github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
-EDUCATION
-Doon University, Dehradun | 2024–2028
-B.Tech in Computer Science and Engineering | CGPA 8.56/10
-TECHNICAL SKILLS
-Deep learning: PyTorch | Transfer learning | ResNet50 | Image denoising
-Transformers: Pretrained inference | Text features | LoRA | QLoRA | Quantization
-Programming: Python | NumPy | Git | Jupyter
-Evaluation: Detection models | Image classification | Feature extraction
+Programming: Python | NumPy | Pandas | scikit-learn | PyTorch
+Deep Learning: TensorFlow | CNNs | ResNet50 | Transformers
+Research: Transformer inference | Image denoising | Transfer learning
+AI & LLMs: RAG | Vector retrieval | Tool-using agents | LoRA | QLoRA
+Backend: FastAPI | LLM APIs | Request handling
+Tools: Git | Linux | Jupyter
 PROFESSIONAL EXPERIENCE
 Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
 Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
@@ -67,12 +31,12 @@ Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
 Experimented with LoRA, QLoRA and quantization on local language models.
-Integrated Qwen first, then Gemini, and later used Grok as the primary model.
-Built a legal RAG chatbot with FastAPI. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
-Built a multi-agent workflow that uses tools to handle multi-step requests. When retrieval lacked relevant material, the agents used external search and summarized the results.
-Medical Image Analysis
-Used PyTorch and YOLOv8 to localize tumours in brain MRI scans. Built a Streamlit viewer for model predictions.
-Applied transfer learning with ResNet50 to classify clinical and histopathological oral cancer images.
+Integrated LLM APIs, starting with Qwen, then Gemini and now primarily Grok.
+Built a FastAPI backend for a legal RAG chatbot. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
+Built a multi-agent workflow with connected search tools. When retrieval returned insufficient context, the agents used external search and summarized the results.
+Brain Tumor Detection — MRI / YOLO
+Prepared brain MRI scans and manually annotated bounding boxes around tumors.
+Trained and evaluated a YOLOv8 detector in PyTorch and visualized predictions in Streamlit.
 Security Alert Classifier
 Built a classifier that uses the text of security alerts to distinguish alert categories.
 Ran pretrained BERT and RoBERTa inference to extract text features for classification.

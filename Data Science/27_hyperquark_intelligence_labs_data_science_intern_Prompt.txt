@@ -15,10 +15,12 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Data analysis: Python | SQL | Pandas | NumPy | CSV | Exploratory data analysis
-Statistics: Mean | Median | Mode | Linear and logistic regression
-Machine learning: scikit-learn | Decision trees | Bagging | Boosting | Model evaluation
+Data science: Python | Pandas | NumPy | scikit-learn | Descriptive statistics
+Supervised ML: Linear and logistic regression | Decision trees | Bagging | Boosting
 Clustering: K-means | DBSCAN | Hierarchical clustering
+Experiments: Reinforcement learning | Neural networks from scratch
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
+Analysis: Descriptive statistics | Matplotlib | Seaborn | Power BI
 PROFESSIONAL EXPERIENCE
 Academic ERP Development | PostgreSQL | SQL | Power BI
 Managed academic records in PostgreSQL with SQL and visualized attendance data in Power BI for reporting.
@@ -29,15 +31,17 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
-House Price Prediction
-Built a regression project to estimate house prices from property data.
-Used property attributes as inputs and produced a numerical price estimate for each prediction.
-AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
+E-commerce Exploratory Data Analysis
+Cleaned transaction records with Python, Pandas and NumPy. Checked missing values and investigated anomalies before calculating the mean, median and mode.
+Plotted purchase distributions with Matplotlib and Seaborn to identify patterns in customer behavior.
+Regression, Classification and Clustering
+Used Python and scikit-learn to model house prices as a continuous target from property attributes.
+Built a binary classifier for Titanic passenger records to predict survival from passenger features.
+Implemented linear regression from scratch by combining weighted input features to calculate a continuous prediction.
+Grouped unlabeled observations with K-means, DBSCAN and hierarchical clustering. Ran separate reinforcement learning experiments.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

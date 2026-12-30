@@ -15,10 +15,12 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | FastAPI | API integration | Git
-Language models: LLM APIs | Tool-using agents | LoRA | QLoRA | Quantization
-Retrieval: Retrieval-augmented generation (RAG) | Vector search | Summarization
-Databases: PostgreSQL | MySQL | MongoDB | SQL
+Programming: Python | SQL
+Retrieval: RAG | Vector search | External search | Summarization
+AI & LLMs: Multi-agent systems | LoRA | QLoRA | Quantization
+Backend: FastAPI | LLM APIs | API request handling
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
+Tools: Git | Linux | Jupyter
 PROFESSIONAL EXPERIENCE
 Academic ERP Development | PostgreSQL | SQL | Power BI
 Designed PostgreSQL schemas for academic and administrative records, managed data with SQL and built Power BI attendance reports.
@@ -30,18 +32,16 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a legal RAG chatbot with FastAPI. Handled API requests, retrieved documents from a vector database and used an LLM to summarize them.
-Built a multi-agent workflow that uses tools to handle multi-step requests. When retrieval lacked relevant material, the agents used external search and summarized the results.
-Integrated Qwen first, then Gemini, and later used Grok as the primary model.
+Implemented RAG for legal questions. Retrieved documents from a vector database and passed the results to an LLM for summarization through a FastAPI backend.
+Built a multi-agent workflow with connected search tools. When retrieval returned insufficient context, the agents used external search and summarized the results.
+Integrated LLM APIs, starting with Qwen, then Gemini and now primarily Grok.
 Experimented with LoRA, QLoRA and quantization on local language models.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
 Security Alert Classifier
 Built a classifier that uses the text of security alerts to distinguish alert categories.
 Ran pretrained BERT and RoBERTa inference to extract text features for classification.
-Neural Network from Scratch
-Implemented a small neural network from scratch to study how layers transform inputs.
-Computed intermediate layer outputs and passed them forward to generate predictions.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

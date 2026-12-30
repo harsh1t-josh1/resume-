@@ -15,10 +15,10 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Data preparation: Python | Pandas | CSV file handling | Cleaning | Exploratory data analysis
-Databases: SQL | MySQL | PostgreSQL
-Statistics: Descriptive statistics | Mean | Median | Mode
-Visualization: Power BI | Matplotlib | Seaborn | Jupyter
+Tabular data: Python | Pandas | NumPy | CSV cleaning | Missing values
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
+Visualization: Power BI | Matplotlib | Seaborn
+Modeling: scikit-learn | Linear and logistic regression | Decision trees
 PROFESSIONAL EXPERIENCE
 Academic ERP Development | PostgreSQL | SQL | Power BI
 Managed academic records in PostgreSQL with SQL and visualized attendance data in Power BI for reporting.
@@ -29,15 +29,15 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
+E-commerce Exploratory Data Analysis
+Checked missing values and anomalies in transaction data with Python, Pandas and NumPy. Summarized purchases using the mean, median and mode.
+Plotted purchase distributions with Matplotlib and Seaborn to identify patterns in customer behavior.
 Aadhaar Demographic Data Analysis
 Used Python and SQL to clean demographic records for the Aadhaar Data Science Hackathon.
 Explored the cleaned data to identify patterns in the distribution of demographic records.
-E-commerce Customer Analysis
-Investigated anomalous transaction records and cleaned the data with Pandas and NumPy.
-Analyzed distributions in the cleaned records to identify patterns in customer purchases.
-Titanic Survival Prediction
-Built a classification project using passenger records from the Titanic dataset.
-Modeled survival as a binary outcome to predict whether a passenger survived.
+House Price Prediction and Titanic Survival Classification
+Built a binary classifier for Titanic passenger records to predict survival from passenger features.
+Used Python and scikit-learn to model house prices as a continuous target from property attributes.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

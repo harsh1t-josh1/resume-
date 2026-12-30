@@ -15,52 +15,11 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | SQL | Java | C++
-Debugging: Tracebacks | Breakpoints | Stepping | State inspection
-Data handling: Python scripting | Pandas | CSV | PostgreSQL
-Tools: Git | GitHub | Linux | VS Code
-PROFESSIONAL EXPERIENCE
-Python Tutor | Programming and debugging
-Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
-Academic ERP Development | PostgreSQL | SQL | Power BI
-Designed PostgreSQL schemas for academic and administrative records, managed data with SQL and built Power BI attendance reports.
-Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
-Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
-Applied MediaPipe to estimate and analyze human poses in a controlled research setting.
-Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
-Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
-Worked on HDR image enhancement and transformer-based image denoising.
-SELECTED PROJECTS
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
-Linear Regression from Scratch
-Implemented linear regression without relying on a prebuilt regression estimator.
-Combined input values with fitted coefficients to produce numerical predictions.
-AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a FastAPI backend that handles legal queries, retrieves documents from a vector database and calls an LLM API.
-Reviewed authentication flows, API access controls and audit logs during an authorized assessment.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-HACKATHONS & AWARDS
-Two first prizes   |   Doon University hackathons
-Participant   |   Aadhaar Data Science Hackathon
-Review before use — CLI, logging and unit tests remain unverified. Check 2028 cohort eligibility.
-
-Use only the verified evidence below for this role. Keep a single-column, one-page A4 resume with education first, bold skill categories, pipe-separated skills and teal section bars. Retain the exact internship titles, dates and bullet counts. Keep at least two technical bullets per project in the order shown. Preserve the award wording and avoid sensitive details. Keep projects separate from employment. Flag unverified qualifications outside the resume.
-
-Harshit Joshi
-Python Tooling Intern
-Dehradun, Uttarakhand   |   +91 9119755165   |   24ce44@doonuniversity.ac.in
-github.com/harsh1t-josh1   |   linkedin.com/in/harshit-joshi
-EDUCATION
-Doon University, Dehradun | 2024–2028
-B.Tech in Computer Science and Engineering | CGPA 8.56/10
-TECHNICAL SKILLS
 Debugging: Tracebacks | Breakpoints | Stepping | State inspection | Print debugging
 Programming: Python | Scripting | Code analysis | SQL
 Data handling: Audit log review | CSV | Pandas | FastAPI
 Tools: Git | GitHub | Linux | VS Code
+API review: Authentication | Audit logs | Access controls
 PROFESSIONAL EXPERIENCE
 Python Tutor | Programming and debugging
 Guided students through runtime and logical errors using tracebacks, breakpoints, stepping and state inspection. Demonstrated print debugging with f-strings.
@@ -74,16 +33,15 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Reviewed audit logs alongside backend request handling and authentication flows in an authorized assessment.
-Built a FastAPI backend that handles legal queries, retrieves documents from a vector database and calls an LLM API.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
-CCTV Road Accident Detection
-Found that an imbalance in the training data biased YOLOv8 toward car-to-car collisions.
-Re-annotated and augmented rarer cases, retrained the detector and evaluated detections by accident type.
+Reviewed authentication flows, API access controls and audit logs in an authorized assessment.
+Built a FastAPI backend to handle chatbot requests and retrieve legal documents from a vector database.
+Integrated LLM APIs to summarize retrieved material and connected agents to external search when local results were insufficient.
+Security Alert Classifier
+Built a classifier that uses the text of security alerts to distinguish alert categories.
+Ran pretrained BERT and RoBERTa inference to extract text features for classification.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

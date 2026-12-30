@@ -17,7 +17,7 @@ B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
 Programming: Python | SQL | Java | C++
 Backend: FastAPI | API request handling | Database integration
-Databases: PostgreSQL | MySQL | MongoDB | Relational schema design
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
 Tools: Git | GitHub | Linux | VS Code | Python debugging
 PROFESSIONAL EXPERIENCE
 Python Tutor | Programming and debugging
@@ -32,15 +32,14 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a FastAPI backend that handles legal queries, retrieves documents from a vector database and calls an LLM API.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
+Built a FastAPI backend to handle chatbot requests and retrieve legal documents from a vector database.
+Integrated LLM APIs to summarize retrieved material and connected agents to external search when local results were insufficient.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
 Free-Space Optical Communication | Research Report
 Studied the architecture of optical communication systems and the effects of atmospheric conditions.
 Compared the limitations of free-space optical links with those of radio communication in a research report.
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

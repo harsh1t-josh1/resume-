@@ -15,11 +15,11 @@ EDUCATION
 Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
-Programming: Python | scikit-learn | NumPy | Pandas | Git | Jupyter
+Programming: Python | NumPy | Pandas | scikit-learn
 Supervised ML: Linear and logistic regression | Decision trees | Bagging | Boosting
 Clustering: K-means | DBSCAN | Hierarchical clustering
-Analysis: Exploratory data analysis | Descriptive statistics | Model evaluation
 Experiments: Reinforcement learning | Neural networks from scratch
+Evaluation: Detection evaluation | Class imbalance | Data augmentation
 PROFESSIONAL EXPERIENCE
 Computer Vision Intern | DRDO, IRDE, Dehradun | August 2025
 Used YOLO and Haar Cascade methods for person detection and classification in real-time video.
@@ -28,15 +28,16 @@ Computer Vision Intern | DRDO, IRDE, Dehradun | October 2024–January 2025
 Built Python and OpenCV workflows for image filtering, quantization and false-color X-ray visualization. Evaluated detection models.
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
-AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-CCTV Road Accident Detection
-Evaluated a YOLOv8 accident detector and traced its bias toward car-to-car collisions to class imbalance.
-Annotated and augmented underrepresented classes, then retrained and checked results by accident type.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
+CCTV Road Accident Detection & Emergency Alert System
+Addressed bias toward car-to-car collisions by annotating and augmenting rare accident classes, retraining YOLOv8 and evaluating detections by class.
+Built a real-time collision detection pipeline for CCTV video using YOLOv8, OpenCV and MediaPipe.
+Designed an emergency notification workflow to alert police and hospital responders after a detected collision.
 Neural Network from Scratch
-Implemented a small neural network from scratch to study how layers transform inputs.
-Computed intermediate layer outputs and passed them forward to generate predictions.
+Built a small neural network by implementing the computations for each layer.
+Passed the output of each layer into the next to compute predictions in a forward pass.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon

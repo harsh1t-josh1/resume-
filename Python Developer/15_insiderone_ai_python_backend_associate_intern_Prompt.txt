@@ -16,7 +16,7 @@ Doon University, Dehradun | 2024–2028
 B.Tech in Computer Science and Engineering | CGPA 8.56/10
 TECHNICAL SKILLS
 Backend: FastAPI | API request handling | Database integration
-Databases: PostgreSQL | MySQL | MongoDB | Relational schema design
+Databases: SQL | MySQL | PostgreSQL | MongoDB (NoSQL)
 Programming: Python | SQL | Java | C++
 Tools: Git | GitHub | Linux | VS Code | Python debugging
 PROFESSIONAL EXPERIENCE
@@ -32,15 +32,14 @@ Built Python and OpenCV workflows for image filtering, quantization and false-co
 Worked on HDR image enhancement and transformer-based image denoising.
 SELECTED PROJECTS
 AdvoIn LegalTech Platform — AdvoIn Private Limited | SaaS Product
-Implemented FastAPI request handling for legal questions and connected the backend to a vector database and an LLM API.
-Built a rule-based advocate recommender that scores candidates by weighting their experience.
-Redistributed requests as workloads changed and rotated assignments among available advocates.
-Aadhaar Demographic Data Analysis
-Used Python and SQL to clean demographic records for the Aadhaar Data Science Hackathon.
-Explored the cleaned data to identify patterns in the distribution of demographic records.
-E-commerce Customer Analysis
-Cleaned transaction records in Python with Pandas and NumPy and investigated anomalies.
-Examined purchase distributions to identify patterns in customer buying behavior.
+Implemented FastAPI request handling for legal questions and connected the backend to a vector database for document retrieval.
+Integrated LLM APIs to summarize retrieved material and connected agents to external search when local results were insufficient.
+AdvoIn Advocate Recommendation System
+Implemented rule-based ranking with weighted experience scores to recommend available advocates.
+Redistributed incoming requests as workloads changed and rotated assignments among available advocates.
+Security Alert Classifier
+Built a classifier that uses the text of security alerts to distinguish alert categories.
+Ran pretrained BERT and RoBERTa inference to extract text features for classification.
 HACKATHONS & AWARDS
 Two first prizes   |   Doon University hackathons
 Participant   |   Aadhaar Data Science Hackathon
